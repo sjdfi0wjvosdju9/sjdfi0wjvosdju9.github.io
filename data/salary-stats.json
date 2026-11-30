@@ -1,43 +1,44 @@
 {
-  "generated_at": "2026-11-16 09:01 (UTC+8)",
+  "generated_at": "2026-11-30 09:01 (UTC+8)",
   "companies_in_pool": 266,
-  "postings_scanned": 18644,
-  "postings_with_salary": 8046,
-  "share_with_salary": 43.2,
-  "remote_share": 28.7,
-  "median_mid": 200318,
+  "postings_scanned": 18408,
+  "postings_with_salary": 8136,
+  "share_with_salary": 44.2,
+  "remote_share": 28.9,
+  "median_mid": 201600,
   "p25_mid": 150000,
-  "p75_mid": 257700,
-  "p90_mid": 324000,
-  "sample_rows": 1492,
+  "p75_mid": 256400,
+  "p90_mid": 325500,
+  "sample_rows": 1509,
   "failed_companies": [
     "melio",
     "dlocal",
+    "cedar",
     "readme"
   ],
   "salary_by_ats": {
-    "greenhouse": 5079,
-    "ashby": 2807,
-    "lever": 160
+    "greenhouse": 5000,
+    "ashby": 2975,
+    "lever": 161
   },
   "publication_by_ats": [
     {
       "ats": "greenhouse",
-      "postings": 11383,
-      "with_salary": 5079,
-      "rate": 44.6
+      "postings": 11140,
+      "with_salary": 5000,
+      "rate": 44.9
     },
     {
       "ats": "ashby",
-      "postings": 5510,
-      "with_salary": 2807,
-      "rate": 50.9
+      "postings": 5635,
+      "with_salary": 2975,
+      "rate": 52.8
     },
     {
       "ats": "lever",
-      "postings": 1682,
-      "with_salary": 160,
-      "rate": 9.5
+      "postings": 1564,
+      "with_salary": 161,
+      "rate": 10.3
     },
     {
       "ats": "workable",
@@ -50,65 +51,79 @@
     {
       "slug": "rain",
       "ats": "ashby",
+      "postings": 46,
+      "with_salary": 46,
+      "rate": 100.0
+    },
+    {
+      "slug": "hex",
+      "ats": "ashby",
       "postings": 45,
       "with_salary": 45,
       "rate": 100.0
     },
     {
-      "slug": "hex",
+      "slug": "sentry",
       "ats": "ashby",
       "postings": 40,
       "with_salary": 40,
       "rate": 100.0
     },
     {
-      "slug": "sentry",
-      "ats": "ashby",
-      "postings": 39,
-      "with_salary": 39,
-      "rate": 100.0
-    },
-    {
       "slug": "algolia",
       "ats": "greenhouse",
-      "postings": 30,
-      "with_salary": 30,
+      "postings": 25,
+      "with_salary": 25,
       "rate": 100.0
-    },
-    {
-      "slug": "mercury",
-      "ats": "greenhouse",
-      "postings": 79,
-      "with_salary": 78,
-      "rate": 98.7
     },
     {
       "slug": "chime",
       "ats": "greenhouse",
-      "postings": 71,
-      "with_salary": 70,
-      "rate": 98.6
+      "postings": 76,
+      "with_salary": 75,
+      "rate": 98.7
+    },
+    {
+      "slug": "mercury",
+      "ats": "greenhouse",
+      "postings": 67,
+      "with_salary": 66,
+      "rate": 98.5
     },
     {
       "slug": "modal",
       "ats": "ashby",
-      "postings": 43,
-      "with_salary": 42,
-      "rate": 97.7
+      "postings": 53,
+      "with_salary": 52,
+      "rate": 98.1
     },
     {
       "slug": "temporal",
       "ats": "ashby",
-      "postings": 84,
-      "with_salary": 82,
-      "rate": 97.6
+      "postings": 90,
+      "with_salary": 88,
+      "rate": 97.8
     },
     {
       "slug": "klaviyo",
       "ats": "greenhouse",
-      "postings": 140,
-      "with_salary": 136,
-      "rate": 97.1
+      "postings": 119,
+      "with_salary": 116,
+      "rate": 97.5
+    },
+    {
+      "slug": "render",
+      "ats": "ashby",
+      "postings": 39,
+      "with_salary": 38,
+      "rate": 97.4
+    },
+    {
+      "slug": "plaid",
+      "ats": "ashby",
+      "postings": 144,
+      "with_salary": 140,
+      "rate": 97.2
     },
     {
       "slug": "faire",
@@ -118,81 +133,53 @@
       "rate": 97.1
     },
     {
-      "slug": "plaid",
-      "ats": "ashby",
-      "postings": 141,
-      "with_salary": 136,
-      "rate": 96.5
-    },
-    {
       "slug": "ramp",
       "ats": "ashby",
-      "postings": 179,
-      "with_salary": 172,
-      "rate": 96.1
+      "postings": 183,
+      "with_salary": 174,
+      "rate": 95.1
     },
     {
       "slug": "sofi",
       "ats": "greenhouse",
-      "postings": 48,
-      "with_salary": 46,
-      "rate": 95.8
+      "postings": 57,
+      "with_salary": 54,
+      "rate": 94.7
+    },
+    {
+      "slug": "tailscale",
+      "ats": "greenhouse",
+      "postings": 87,
+      "with_salary": 82,
+      "rate": 94.3
+    },
+    {
+      "slug": "oscar",
+      "ats": "greenhouse",
+      "postings": 176,
+      "with_salary": 165,
+      "rate": 93.8
     },
     {
       "slug": "baseten",
       "ats": "ashby",
-      "postings": 102,
-      "with_salary": 97,
-      "rate": 95.1
+      "postings": 111,
+      "with_salary": 104,
+      "rate": 93.7
     },
     {
       "slug": "sardine",
       "ats": "ashby",
       "postings": 40,
-      "with_salary": 38,
-      "rate": 95.0
-    },
-    {
-      "slug": "render",
-      "ats": "ashby",
-      "postings": 38,
-      "with_salary": 36,
-      "rate": 94.7
-    },
-    {
-      "slug": "lightningai",
-      "ats": "greenhouse",
-      "postings": 51,
-      "with_salary": 48,
-      "rate": 94.1
-    },
-    {
-      "slug": "oscar",
-      "ats": "greenhouse",
-      "postings": 181,
-      "with_salary": 170,
-      "rate": 93.9
-    },
-    {
-      "slug": "tailscale",
-      "ats": "greenhouse",
-      "postings": 79,
-      "with_salary": 74,
-      "rate": 93.7
-    },
-    {
-      "slug": "instacart",
-      "ats": "greenhouse",
-      "postings": 85,
-      "with_salary": 79,
-      "rate": 92.9
+      "with_salary": 37,
+      "rate": 92.5
     },
     {
       "slug": "headway",
       "ats": "ashby",
-      "postings": 92,
-      "with_salary": 84,
-      "rate": 91.3
+      "postings": 87,
+      "with_salary": 79,
+      "rate": 90.8
     },
     {
       "slug": "delfina",
@@ -202,800 +189,793 @@
       "rate": 90.0
     },
     {
-      "slug": "gocardless",
-      "ats": "greenhouse",
-      "postings": 29,
-      "with_salary": 26,
-      "rate": 89.7
-    },
-    {
       "slug": "mavenclinic",
       "ats": "greenhouse",
-      "postings": 27,
-      "with_salary": 24,
+      "postings": 36,
+      "with_salary": 32,
       "rate": 88.9
+    },
+    {
+      "slug": "instacart",
+      "ats": "greenhouse",
+      "postings": 97,
+      "with_salary": 86,
+      "rate": 88.7
+    },
+    {
+      "slug": "hopper",
+      "ats": "ashby",
+      "postings": 33,
+      "with_salary": 29,
+      "rate": 87.9
+    },
+    {
+      "slug": "lightningai",
+      "ats": "greenhouse",
+      "postings": 49,
+      "with_salary": 43,
+      "rate": 87.8
     },
     {
       "slug": "appfolio",
       "ats": "ashby",
-      "postings": 35,
-      "with_salary": 31,
-      "rate": 88.6
-    },
-    {
-      "slug": "alloy",
-      "ats": "greenhouse",
-      "postings": 32,
-      "with_salary": 28,
+      "postings": 40,
+      "with_salary": 35,
       "rate": 87.5
-    },
-    {
-      "slug": "anthropic",
-      "ats": "greenhouse",
-      "postings": 664,
-      "with_salary": 570,
-      "rate": 85.8
     },
     {
       "slug": "affirm",
       "ats": "greenhouse",
-      "postings": 214,
-      "with_salary": 183,
+      "postings": 216,
+      "with_salary": 188,
+      "rate": 87.0
+    },
+    {
+      "slug": "anthropic",
+      "ats": "greenhouse",
+      "postings": 634,
+      "with_salary": 542,
       "rate": 85.5
     },
     {
       "slug": "perplexity",
       "ats": "ashby",
-      "postings": 141,
-      "with_salary": 120,
-      "rate": 85.1
+      "postings": 150,
+      "with_salary": 128,
+      "rate": 85.3
+    },
+    {
+      "slug": "alloy",
+      "ats": "greenhouse",
+      "postings": 34,
+      "with_salary": 29,
+      "rate": 85.3
     },
     {
       "slug": "coinbase",
       "ats": "greenhouse",
-      "postings": 247,
-      "with_salary": 205,
-      "rate": 83.0
-    },
-    {
-      "slug": "swordhealth",
-      "ats": "greenhouse",
-      "postings": 46,
-      "with_salary": 38,
-      "rate": 82.6
+      "postings": 245,
+      "with_salary": 204,
+      "rate": 83.3
     },
     {
       "slug": "robinhood",
       "ats": "greenhouse",
-      "postings": 165,
+      "postings": 162,
       "with_salary": 134,
-      "rate": 81.2
+      "rate": 82.7
     },
     {
-      "slug": "wealthsimple",
+      "slug": "langchain",
       "ats": "ashby",
-      "postings": 41,
-      "with_salary": 33,
-      "rate": 80.5
-    },
-    {
-      "slug": "d2l",
-      "ats": "greenhouse",
-      "postings": 25,
-      "with_salary": 20,
-      "rate": 80.0
-    },
-    {
-      "slug": "openai",
-      "ats": "ashby",
-      "postings": 838,
-      "with_salary": 664,
-      "rate": 79.2
-    },
-    {
-      "slug": "vercel",
-      "ats": "greenhouse",
-      "postings": 86,
-      "with_salary": 68,
-      "rate": 79.1
+      "postings": 100,
+      "with_salary": 81,
+      "rate": 81.0
     },
     {
       "slug": "fivetran",
       "ats": "greenhouse",
-      "postings": 192,
-      "with_salary": 148,
-      "rate": 77.1
+      "postings": 196,
+      "with_salary": 158,
+      "rate": 80.6
     },
     {
-      "slug": "braze",
+      "slug": "deepgram",
+      "ats": "ashby",
+      "postings": 40,
+      "with_salary": 32,
+      "rate": 80.0
+    },
+    {
+      "slug": "vercel",
       "ats": "greenhouse",
-      "postings": 335,
-      "with_salary": 258,
-      "rate": 77.0
+      "postings": 85,
+      "with_salary": 67,
+      "rate": 78.8
+    },
+    {
+      "slug": "openai",
+      "ats": "ashby",
+      "postings": 876,
+      "with_salary": 682,
+      "rate": 77.9
+    },
+    {
+      "slug": "wealthsimple",
+      "ats": "ashby",
+      "postings": 36,
+      "with_salary": 28,
+      "rate": 77.8
+    },
+    {
+      "slug": "d2l",
+      "ats": "greenhouse",
+      "postings": 29,
+      "with_salary": 22,
+      "rate": 75.9
     },
     {
       "slug": "omni",
       "ats": "ashby",
-      "postings": 33,
-      "with_salary": 25,
-      "rate": 75.8
+      "postings": 32,
+      "with_salary": 24,
+      "rate": 75.0
+    },
+    {
+      "slug": "span",
+      "ats": "ashby",
+      "postings": 31,
+      "with_salary": 23,
+      "rate": 74.2
+    },
+    {
+      "slug": "pagerduty",
+      "ats": "greenhouse",
+      "postings": 49,
+      "with_salary": 36,
+      "rate": 73.5
+    },
+    {
+      "slug": "braze",
+      "ats": "greenhouse",
+      "postings": 350,
+      "with_salary": 257,
+      "rate": 73.4
     },
     {
       "slug": "writer",
       "ats": "ashby",
       "postings": 45,
-      "with_salary": 34,
-      "rate": 75.6
-    },
-    {
-      "slug": "deepgram",
-      "ats": "ashby",
-      "postings": 64,
-      "with_salary": 47,
-      "rate": 73.4
-    },
-    {
-      "slug": "span",
-      "ats": "ashby",
-      "postings": 26,
-      "with_salary": 19,
-      "rate": 73.1
-    },
-    {
-      "slug": "clickup",
-      "ats": "ashby",
-      "postings": 47,
-      "with_salary": 34,
-      "rate": 72.3
+      "with_salary": 33,
+      "rate": 73.3
     },
     {
       "slug": "brex",
       "ats": "greenhouse",
-      "postings": 286,
-      "with_salary": 206,
-      "rate": 72.0
+      "postings": 261,
+      "with_salary": 190,
+      "rate": 72.8
     },
     {
-      "slug": "entrata",
-      "ats": "lever",
+      "slug": "mesh",
+      "ats": "greenhouse",
       "postings": 25,
       "with_salary": 18,
       "rate": 72.0
     },
     {
-      "slug": "pagerduty",
-      "ats": "greenhouse",
-      "postings": 46,
-      "with_salary": 33,
-      "rate": 71.7
-    },
-    {
-      "slug": "cohere",
-      "ats": "ashby",
-      "postings": 121,
-      "with_salary": 86,
-      "rate": 71.1
-    },
-    {
       "slug": "zocdoc",
       "ats": "greenhouse",
-      "postings": 67,
-      "with_salary": 46,
-      "rate": 68.7
-    },
-    {
-      "slug": "snyk",
-      "ats": "ashby",
-      "postings": 38,
-      "with_salary": 26,
-      "rate": 68.4
-    },
-    {
-      "slug": "asana",
-      "ats": "greenhouse",
-      "postings": 107,
-      "with_salary": 73,
-      "rate": 68.2
+      "postings": 60,
+      "with_salary": 43,
+      "rate": 71.7
     },
     {
       "slug": "scaleai",
       "ats": "greenhouse",
-      "postings": 170,
+      "postings": 158,
       "with_salary": 113,
-      "rate": 66.5
+      "rate": 71.5
+    },
+    {
+      "slug": "cohere",
+      "ats": "ashby",
+      "postings": 122,
+      "with_salary": 85,
+      "rate": 69.7
+    },
+    {
+      "slug": "clickup",
+      "ats": "ashby",
+      "postings": 50,
+      "with_salary": 34,
+      "rate": 68.0
+    },
+    {
+      "slug": "asana",
+      "ats": "greenhouse",
+      "postings": 104,
+      "with_salary": 69,
+      "rate": 66.3
+    },
+    {
+      "slug": "snyk",
+      "ats": "ashby",
+      "postings": 35,
+      "with_salary": 23,
+      "rate": 65.7
+    },
+    {
+      "slug": "entrata",
+      "ats": "lever",
+      "postings": 27,
+      "with_salary": 17,
+      "rate": 63.0
     },
     {
       "slug": "snowflake",
       "ats": "ashby",
-      "postings": 371,
-      "with_salary": 239,
-      "rate": 64.4
-    },
-    {
-      "slug": "elastic",
-      "ats": "greenhouse",
-      "postings": 398,
-      "with_salary": 247,
-      "rate": 62.1
-    },
-    {
-      "slug": "gemini",
-      "ats": "greenhouse",
-      "postings": 28,
-      "with_salary": 17,
-      "rate": 60.7
-    },
-    {
-      "slug": "vanta",
-      "ats": "ashby",
-      "postings": 80,
-      "with_salary": 48,
-      "rate": 60.0
+      "postings": 377,
+      "with_salary": 232,
+      "rate": 61.5
     },
     {
       "slug": "kong",
       "ats": "ashby",
-      "postings": 109,
-      "with_salary": 65,
-      "rate": 59.6
-    },
-    {
-      "slug": "figma",
-      "ats": "greenhouse",
-      "postings": 139,
-      "with_salary": 82,
-      "rate": 59.0
-    },
-    {
-      "slug": "6sense",
-      "ats": "greenhouse",
-      "postings": 34,
-      "with_salary": 20,
-      "rate": 58.8
+      "postings": 114,
+      "with_salary": 70,
+      "rate": 61.4
     },
     {
       "slug": "starburst",
       "ats": "greenhouse",
       "postings": 36,
-      "with_salary": 21,
-      "rate": 58.3
-    },
-    {
-      "slug": "launchdarkly",
-      "ats": "greenhouse",
-      "postings": 38,
       "with_salary": 22,
-      "rate": 57.9
-    },
-    {
-      "slug": "togetherai",
-      "ats": "greenhouse",
-      "postings": 80,
-      "with_salary": 43,
-      "rate": 53.8
-    },
-    {
-      "slug": "onetrust",
-      "ats": "greenhouse",
-      "postings": 81,
-      "with_salary": 43,
-      "rate": 53.1
-    },
-    {
-      "slug": "ripple",
-      "ats": "greenhouse",
-      "postings": 110,
-      "with_salary": 58,
-      "rate": 52.7
-    },
-    {
-      "slug": "stockx",
-      "ats": "greenhouse",
-      "postings": 31,
-      "with_salary": 16,
-      "rate": 51.6
-    },
-    {
-      "slug": "databricks",
-      "ats": "greenhouse",
-      "postings": 881,
-      "with_salary": 450,
-      "rate": 51.1
+      "rate": 61.1
     },
     {
       "slug": "contentful",
       "ats": "greenhouse",
-      "postings": 45,
-      "with_salary": 23,
-      "rate": 51.1
+      "postings": 48,
+      "with_salary": 29,
+      "rate": 60.4
     },
     {
-      "slug": "latitude",
+      "slug": "elastic",
       "ats": "greenhouse",
-      "postings": 28,
-      "with_salary": 14,
-      "rate": 50.0
+      "postings": 373,
+      "with_salary": 223,
+      "rate": 59.8
     },
     {
-      "slug": "singlestore",
+      "slug": "figma",
       "ats": "greenhouse",
-      "postings": 39,
-      "with_salary": 19,
-      "rate": 48.7
+      "postings": 140,
+      "with_salary": 83,
+      "rate": 59.3
     },
     {
-      "slug": "chargepoint",
+      "slug": "togetherai",
       "ats": "greenhouse",
-      "postings": 42,
+      "postings": 81,
+      "with_salary": 48,
+      "rate": 59.3
+    },
+    {
+      "slug": "launchdarkly",
+      "ats": "greenhouse",
+      "postings": 35,
       "with_salary": 20,
-      "rate": 47.6
+      "rate": 57.1
+    },
+    {
+      "slug": "6sense",
+      "ats": "greenhouse",
+      "postings": 35,
+      "with_salary": 20,
+      "rate": 57.1
+    },
+    {
+      "slug": "ripple",
+      "ats": "greenhouse",
+      "postings": 105,
+      "with_salary": 59,
+      "rate": 56.2
+    },
+    {
+      "slug": "vanta",
+      "ats": "ashby",
+      "postings": 61,
+      "with_salary": 33,
+      "rate": 54.1
     },
     {
       "slug": "clickhouse",
       "ats": "ashby",
-      "postings": 181,
-      "with_salary": 85,
-      "rate": 47.0
+      "postings": 198,
+      "with_salary": 106,
+      "rate": 53.5
     },
     {
-      "slug": "smartsheet",
+      "slug": "singlestore",
       "ats": "greenhouse",
-      "postings": 73,
-      "with_salary": 34,
-      "rate": 46.6
+      "postings": 38,
+      "with_salary": 20,
+      "rate": 52.6
+    },
+    {
+      "slug": "databricks",
+      "ats": "greenhouse",
+      "postings": 876,
+      "with_salary": 458,
+      "rate": 52.3
     },
     {
       "slug": "gitlab",
       "ats": "greenhouse",
-      "postings": 251,
-      "with_salary": 112,
-      "rate": 44.6
+      "postings": 241,
+      "with_salary": 114,
+      "rate": 47.3
     },
     {
-      "slug": "linear",
-      "ats": "ashby",
-      "postings": 33,
-      "with_salary": 13,
-      "rate": 39.4
+      "slug": "chargepoint",
+      "ats": "greenhouse",
+      "postings": 36,
+      "with_salary": 17,
+      "rate": 47.2
     },
     {
-      "slug": "backmarket",
-      "ats": "ashby",
-      "postings": 32,
-      "with_salary": 12,
-      "rate": 37.5
+      "slug": "smartsheet",
+      "ats": "greenhouse",
+      "postings": 79,
+      "with_salary": 37,
+      "rate": 46.8
+    },
+    {
+      "slug": "onetrust",
+      "ats": "greenhouse",
+      "postings": 77,
+      "with_salary": 34,
+      "rate": 44.2
     },
     {
       "slug": "mongodb",
       "ats": "greenhouse",
-      "postings": 373,
-      "with_salary": 137,
-      "rate": 36.7
+      "postings": 400,
+      "with_salary": 148,
+      "rate": 37.0
+    },
+    {
+      "slug": "adyen",
+      "ats": "greenhouse",
+      "postings": 233,
+      "with_salary": 83,
+      "rate": 35.6
     },
     {
       "slug": "flexport",
       "ats": "greenhouse",
-      "postings": 202,
-      "with_salary": 74,
-      "rate": 36.6
+      "postings": 204,
+      "with_salary": 69,
+      "rate": 33.8
     },
     {
-      "slug": "riskified",
+      "slug": "intercom",
       "ats": "greenhouse",
-      "postings": 42,
-      "with_salary": 14,
-      "rate": 33.3
+      "postings": 134,
+      "with_salary": 45,
+      "rate": 33.6
     },
     {
-      "slug": "commercetools",
-      "ats": "greenhouse",
-      "postings": 27,
-      "with_salary": 9,
+      "slug": "linear",
+      "ats": "ashby",
+      "postings": 30,
+      "with_salary": 10,
       "rate": 33.3
     },
     {
       "slug": "jfrog",
       "ats": "greenhouse",
-      "postings": 73,
-      "with_salary": 24,
-      "rate": 32.9
-    },
-    {
-      "slug": "adyen",
-      "ats": "greenhouse",
-      "postings": 246,
-      "with_salary": 78,
-      "rate": 31.7
-    },
-    {
-      "slug": "intercom",
-      "ats": "greenhouse",
-      "postings": 114,
-      "with_salary": 34,
-      "rate": 29.8
+      "postings": 83,
+      "with_salary": 27,
+      "rate": 32.5
     },
     {
       "slug": "airwallex",
       "ats": "ashby",
-      "postings": 480,
-      "with_salary": 139,
-      "rate": 29.0
+      "postings": 500,
+      "with_salary": 156,
+      "rate": 31.2
+    },
+    {
+      "slug": "backmarket",
+      "ats": "ashby",
+      "postings": 26,
+      "with_salary": 8,
+      "rate": 30.8
     },
     {
       "slug": "bloomreach",
       "ats": "greenhouse",
-      "postings": 63,
-      "with_salary": 18,
-      "rate": 28.6
+      "postings": 56,
+      "with_salary": 15,
+      "rate": 26.8
     },
     {
-      "slug": "zoominfo",
+      "slug": "riskified",
       "ats": "greenhouse",
-      "postings": 90,
-      "with_salary": 18,
-      "rate": 20.0
+      "postings": 45,
+      "with_salary": 12,
+      "rate": 26.7
+    },
+    {
+      "slug": "fireblocks",
+      "ats": "greenhouse",
+      "postings": 35,
+      "with_salary": 9,
+      "rate": 25.7
     },
     {
       "slug": "mixpanel",
       "ats": "greenhouse",
       "postings": 41,
-      "with_salary": 8,
-      "rate": 19.5
+      "with_salary": 10,
+      "rate": 24.4
+    },
+    {
+      "slug": "dnb",
+      "ats": "lever",
+      "postings": 93,
+      "with_salary": 22,
+      "rate": 23.7
     },
     {
       "slug": "amplitude",
       "ats": "ashby",
       "postings": 47,
-      "with_salary": 9,
-      "rate": 19.1
-    },
-    {
-      "slug": "dnb",
-      "ats": "lever",
-      "postings": 98,
-      "with_salary": 18,
-      "rate": 18.4
-    },
-    {
-      "slug": "roboflow",
-      "ats": "ashby",
-      "postings": 39,
-      "with_salary": 7,
-      "rate": 17.9
-    },
-    {
-      "slug": "gusto",
-      "ats": "greenhouse",
-      "postings": 75,
-      "with_salary": 13,
-      "rate": 17.3
-    },
-    {
-      "slug": "n8n",
-      "ats": "ashby",
-      "postings": 55,
-      "with_salary": 9,
-      "rate": 16.4
+      "with_salary": 10,
+      "rate": 21.3
     },
     {
       "slug": "shipbobinc",
       "ats": "greenhouse",
-      "postings": 51,
-      "with_salary": 8,
-      "rate": 15.7
-    },
-    {
-      "slug": "tide",
-      "ats": "greenhouse",
-      "postings": 72,
+      "postings": 53,
       "with_salary": 11,
-      "rate": 15.3
-    },
-    {
-      "slug": "cultureamp",
-      "ats": "greenhouse",
-      "postings": 33,
-      "with_salary": 5,
-      "rate": 15.2
-    },
-    {
-      "slug": "samsara",
-      "ats": "greenhouse",
-      "postings": 301,
-      "with_salary": 44,
-      "rate": 14.6
+      "rate": 20.8
     },
     {
       "slug": "lyrahealth",
       "ats": "lever",
-      "postings": 481,
-      "with_salary": 62,
-      "rate": 12.9
+      "postings": 414,
+      "with_salary": 81,
+      "rate": 19.6
     },
     {
-      "slug": "harnessinc",
+      "slug": "zoominfo",
       "ats": "greenhouse",
-      "postings": 66,
-      "with_salary": 8,
-      "rate": 12.1
+      "postings": 88,
+      "with_salary": 17,
+      "rate": 19.3
+    },
+    {
+      "slug": "roboflow",
+      "ats": "ashby",
+      "postings": 38,
+      "with_salary": 7,
+      "rate": 18.4
+    },
+    {
+      "slug": "n8n",
+      "ats": "ashby",
+      "postings": 77,
+      "with_salary": 13,
+      "rate": 16.9
+    },
+    {
+      "slug": "hyperbolic",
+      "ats": "ashby",
+      "postings": 25,
+      "with_salary": 4,
+      "rate": 16.0
+    },
+    {
+      "slug": "gusto",
+      "ats": "greenhouse",
+      "postings": 86,
+      "with_salary": 13,
+      "rate": 15.1
+    },
+    {
+      "slug": "cultureamp",
+      "ats": "greenhouse",
+      "postings": 27,
+      "with_salary": 4,
+      "rate": 14.8
+    },
+    {
+      "slug": "tide",
+      "ats": "greenhouse",
+      "postings": 94,
+      "with_salary": 13,
+      "rate": 13.8
     },
     {
       "slug": "encord",
       "ats": "ashby",
-      "postings": 36,
+      "postings": 32,
       "with_salary": 4,
-      "rate": 11.1
-    },
-    {
-      "slug": "siteminder",
-      "ats": "ashby",
-      "postings": 27,
-      "with_salary": 3,
-      "rate": 11.1
-    },
-    {
-      "slug": "deliveroo",
-      "ats": "greenhouse",
-      "postings": 184,
-      "with_salary": 19,
-      "rate": 10.3
+      "rate": 12.5
     },
     {
       "slug": "wrike",
       "ats": "greenhouse",
-      "postings": 66,
-      "with_salary": 6,
-      "rate": 9.1
+      "postings": 57,
+      "with_salary": 7,
+      "rate": 12.3
+    },
+    {
+      "slug": "samsara",
+      "ats": "greenhouse",
+      "postings": 297,
+      "with_salary": 36,
+      "rate": 12.1
+    },
+    {
+      "slug": "harnessinc",
+      "ats": "greenhouse",
+      "postings": 67,
+      "with_salary": 8,
+      "rate": 11.9
     },
     {
       "slug": "cognition",
       "ats": "ashby",
-      "postings": 112,
-      "with_salary": 9,
-      "rate": 8.0
+      "postings": 120,
+      "with_salary": 12,
+      "rate": 10.0
+    },
+    {
+      "slug": "siteminder",
+      "ats": "ashby",
+      "postings": 37,
+      "with_salary": 3,
+      "rate": 8.1
+    },
+    {
+      "slug": "deliveroo",
+      "ats": "greenhouse",
+      "postings": 193,
+      "with_salary": 15,
+      "rate": 7.8
+    },
+    {
+      "slug": "omadahealth",
+      "ats": "greenhouse",
+      "postings": 27,
+      "with_salary": 2,
+      "rate": 7.4
     },
     {
       "slug": "monzo",
       "ats": "greenhouse",
-      "postings": 57,
+      "postings": 55,
       "with_salary": 4,
-      "rate": 7.0
-    },
-    {
-      "slug": "carta",
-      "ats": "greenhouse",
-      "postings": 76,
-      "with_salary": 4,
-      "rate": 5.3
-    },
-    {
-      "slug": "includedhealth",
-      "ats": "lever",
-      "postings": 43,
-      "with_salary": 2,
-      "rate": 4.7
-    },
-    {
-      "slug": "alan",
-      "ats": "ashby",
-      "postings": 137,
-      "with_salary": 6,
-      "rate": 4.4
+      "rate": 7.3
     },
     {
       "slug": "toast",
       "ats": "greenhouse",
-      "postings": 352,
+      "postings": 294,
       "with_salary": 15,
-      "rate": 4.3
+      "rate": 5.1
+    },
+    {
+      "slug": "carta",
+      "ats": "greenhouse",
+      "postings": 81,
+      "with_salary": 4,
+      "rate": 4.9
     },
     {
       "slug": "qonto",
       "ats": "lever",
-      "postings": 55,
-      "with_salary": 2,
-      "rate": 3.6
+      "postings": 68,
+      "with_salary": 3,
+      "rate": 4.4
     },
     {
-      "slug": "synthesia",
+      "slug": "alan",
       "ats": "ashby",
-      "postings": 31,
-      "with_salary": 1,
-      "rate": 3.2
-    },
-    {
-      "slug": "stripe",
-      "ats": "greenhouse",
-      "postings": 774,
-      "with_salary": 20,
-      "rate": 2.6
+      "postings": 139,
+      "with_salary": 5,
+      "rate": 3.6
     },
     {
       "slug": "block",
       "ats": "greenhouse",
-      "postings": 187,
-      "with_salary": 4,
+      "postings": 180,
+      "with_salary": 6,
+      "rate": 3.3
+    },
+    {
+      "slug": "getyourguide",
+      "ats": "greenhouse",
+      "postings": 71,
+      "with_salary": 2,
+      "rate": 2.8
+    },
+    {
+      "slug": "includedhealth",
+      "ats": "lever",
+      "postings": 39,
+      "with_salary": 1,
+      "rate": 2.6
+    },
+    {
+      "slug": "mollie",
+      "ats": "ashby",
+      "postings": 48,
+      "with_salary": 1,
       "rate": 2.1
     },
     {
       "slug": "workato",
       "ats": "greenhouse",
-      "postings": 60,
+      "postings": 53,
       "with_salary": 1,
-      "rate": 1.7
+      "rate": 1.9
     },
     {
-      "slug": "getyourguide",
+      "slug": "stripe",
       "ats": "greenhouse",
-      "postings": 68,
-      "with_salary": 1,
-      "rate": 1.5
+      "postings": 761,
+      "with_salary": 14,
+      "rate": 1.8
     },
     {
       "slug": "supabase",
       "ats": "ashby",
-      "postings": 77,
+      "postings": 82,
       "with_salary": 1,
-      "rate": 1.3
+      "rate": 1.2
+    },
+    {
+      "slug": "spotify",
+      "ats": "lever",
+      "postings": 97,
+      "with_salary": 1,
+      "rate": 1.0
     },
     {
       "slug": "nubank",
       "ats": "ashby",
-      "postings": 106,
+      "postings": 108,
       "with_salary": 1,
       "rate": 0.9
     },
     {
       "slug": "elevenlabs",
       "ats": "ashby",
-      "postings": 125,
+      "postings": 107,
       "with_salary": 1,
-      "rate": 0.8
-    },
-    {
-      "slug": "sumup",
-      "ats": "greenhouse",
-      "postings": 323,
-      "with_salary": 1,
-      "rate": 0.3
+      "rate": 0.9
     },
     {
       "slug": "gopuff",
       "ats": "lever",
-      "postings": 775,
+      "postings": 745,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "datadog",
       "ats": "greenhouse",
-      "postings": 366,
+      "postings": 373,
       "with_salary": 0,
       "rate": 0.0
     },
     {
-      "slug": "betterhelp",
+      "slug": "sumup",
       "ats": "greenhouse",
-      "postings": 165,
+      "postings": 332,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "notion",
       "ats": "ashby",
-      "postings": 163,
+      "postings": 172,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "justworks",
       "ats": "greenhouse",
-      "postings": 108,
+      "postings": 100,
       "with_salary": 0,
       "rate": 0.0
     },
     {
-      "slug": "langchain",
-      "ats": "ashby",
-      "postings": 103,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "spotify",
-      "ats": "lever",
-      "postings": 86,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "trading212",
-      "ats": "ashby",
-      "postings": 62,
+      "slug": "betterhelp",
+      "ats": "greenhouse",
+      "postings": 91,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "robusta",
       "ats": "workable",
-      "postings": 59,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "mollie",
-      "ats": "ashby",
-      "postings": 48,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "bitpanda",
-      "ats": "greenhouse",
-      "postings": 45,
+      "postings": 62,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "cloudbeds",
       "ats": "greenhouse",
+      "postings": 53,
+      "with_salary": 0,
+      "rate": 0.0
+    },
+    {
+      "slug": "trading212",
+      "ats": "ashby",
       "postings": 39,
+      "with_salary": 0,
+      "rate": 0.0
+    },
+    {
+      "slug": "bitpanda",
+      "ats": "greenhouse",
+      "postings": 36,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "jobber",
       "ats": "ashby",
-      "postings": 38,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "pleo",
-      "ats": "ashby",
-      "postings": 35,
+      "postings": 33,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "marqeta-inc",
       "ats": "ashby",
-      "postings": 34,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "n26",
-      "ats": "greenhouse",
-      "postings": 33,
+      "postings": 32,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "zopa",
       "ats": "lever",
-      "postings": 31,
+      "postings": 32,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "sanity",
       "ats": "ashby",
-      "postings": 31,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "betterment",
-      "ats": "greenhouse",
-      "postings": 28,
+      "postings": 32,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "webflow",
       "ats": "ashby",
-      "postings": 25,
+      "postings": 30,
+      "with_salary": 0,
+      "rate": 0.0
+    },
+    {
+      "slug": "pleo",
+      "ats": "ashby",
+      "postings": 29,
+      "with_salary": 0,
+      "rate": 0.0
+    },
+    {
+      "slug": "n26",
+      "ats": "greenhouse",
+      "postings": 26,
       "with_salary": 0,
       "rate": 0.0
     }
@@ -1004,514 +984,507 @@
     {
       "slug": "gopuff",
       "ats": "lever",
-      "postings": 775,
+      "postings": 745,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "datadog",
       "ats": "greenhouse",
-      "postings": 366,
+      "postings": 373,
       "with_salary": 0,
       "rate": 0.0
     },
     {
-      "slug": "betterhelp",
+      "slug": "sumup",
       "ats": "greenhouse",
-      "postings": 165,
+      "postings": 332,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "notion",
       "ats": "ashby",
-      "postings": 163,
+      "postings": 172,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "justworks",
       "ats": "greenhouse",
-      "postings": 108,
+      "postings": 100,
       "with_salary": 0,
       "rate": 0.0
     },
     {
-      "slug": "langchain",
-      "ats": "ashby",
-      "postings": 103,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "spotify",
-      "ats": "lever",
-      "postings": 86,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "trading212",
-      "ats": "ashby",
-      "postings": 62,
+      "slug": "betterhelp",
+      "ats": "greenhouse",
+      "postings": 91,
       "with_salary": 0,
       "rate": 0.0
     },
     {
       "slug": "robusta",
       "ats": "workable",
-      "postings": 59,
+      "postings": 62,
       "with_salary": 0,
       "rate": 0.0
     },
     {
-      "slug": "mollie",
-      "ats": "ashby",
-      "postings": 48,
-      "with_salary": 0,
-      "rate": 0.0
-    },
-    {
-      "slug": "bitpanda",
+      "slug": "cloudbeds",
       "ats": "greenhouse",
-      "postings": 45,
+      "postings": 53,
       "with_salary": 0,
       "rate": 0.0
     }
   ],
-  "remote_median": 192740,
-  "remote_n": 2306,
-  "onsite_median": 205000,
-  "onsite_n": 5740,
-  "companies_with_pay": 166,
+  "remote_median": 194000,
+  "remote_n": 2348,
+  "onsite_median": 206112,
+  "onsite_n": 5788,
+  "companies_with_pay": 170,
   "family_remote": [
     {
       "family": "other",
-      "remote_n": 223,
-      "remote_median": 161200,
-      "onsite_n": 459,
-      "onsite_median": 198300,
-      "gap_pct": -18.7
+      "remote_n": 230,
+      "remote_median": 155900,
+      "onsite_n": 498,
+      "onsite_median": 193200,
+      "gap_pct": -19.3
     },
     {
       "family": "data / ml",
-      "remote_n": 93,
+      "remote_n": 95,
       "remote_median": 212400,
-      "onsite_n": 282,
+      "onsite_n": 300,
       "onsite_median": 250000,
       "gap_pct": -15.0
     },
     {
       "family": "finance / legal",
-      "remote_n": 191,
-      "remote_median": 175500,
-      "onsite_n": 514,
-      "onsite_median": 205000,
-      "gap_pct": -14.4
+      "remote_n": 195,
+      "remote_median": 178000,
+      "onsite_n": 498,
+      "onsite_median": 202650,
+      "gap_pct": -12.2
     },
     {
       "family": "support / ops",
-      "remote_n": 394,
-      "remote_median": 152300,
-      "onsite_n": 857,
-      "onsite_median": 169000,
-      "gap_pct": -9.9
-    },
-    {
-      "family": "marketing",
-      "remote_n": 118,
-      "remote_median": 179000,
-      "onsite_n": 388,
-      "onsite_median": 193787,
-      "gap_pct": -7.6
+      "remote_n": 384,
+      "remote_median": 152050,
+      "onsite_n": 866,
+      "onsite_median": 170000,
+      "gap_pct": -10.6
     },
     {
       "family": "engineering",
-      "remote_n": 555,
-      "remote_median": 212500,
-      "onsite_n": 1603,
-      "onsite_median": 226000,
-      "gap_pct": -6.0
+      "remote_n": 585,
+      "remote_median": 211000,
+      "onsite_n": 1610,
+      "onsite_median": 227150,
+      "gap_pct": -7.1
     },
     {
       "family": "design",
-      "remote_n": 61,
-      "remote_median": 202800,
+      "remote_n": 62,
+      "remote_median": 203900,
       "onsite_n": 148,
-      "onsite_median": 210500,
-      "gap_pct": -3.7
+      "onsite_median": 215500,
+      "gap_pct": -5.4
+    },
+    {
+      "family": "marketing",
+      "remote_n": 99,
+      "remote_median": 185000,
+      "onsite_n": 376,
+      "onsite_median": 194075,
+      "gap_pct": -4.7
     },
     {
       "family": "product",
-      "remote_n": 164,
-      "remote_median": 225100,
-      "onsite_n": 353,
-      "onsite_median": 231300,
-      "gap_pct": -2.7
+      "remote_n": 163,
+      "remote_median": 225000,
+      "onsite_n": 363,
+      "onsite_median": 225500,
+      "gap_pct": -0.2
     },
     {
       "family": "security",
-      "remote_n": 119,
-      "remote_median": 212200,
-      "onsite_n": 228,
-      "onsite_median": 200475,
-      "gap_pct": 5.8
+      "remote_n": 116,
+      "remote_median": 226667,
+      "onsite_n": 200,
+      "onsite_median": 206112,
+      "gap_pct": 10.0
     },
     {
       "family": "sales",
-      "remote_n": 388,
-      "remote_median": 191000,
-      "onsite_n": 908,
-      "onsite_median": 160000,
-      "gap_pct": 19.4
+      "remote_n": 419,
+      "remote_median": 192750,
+      "onsite_n": 929,
+      "onsite_median": 162500,
+      "gap_pct": 18.6
     }
   ],
-  "snapshot_date": "2026-11-16",
-  "history_points": 4,
-  "momentum_baseline": "2026-11-09",
+  "snapshot_date": "2026-11-30",
+  "history_points": 5,
+  "momentum_baseline": "2026-11-16",
   "momentum": [
     {
-      "company": "fivetran",
-      "jobs_now": 192,
-      "jobs_before": 163,
-      "delta": 29,
-      "delta_pct": 17.8,
-      "paid_now": 148
-    },
-    {
-      "company": "toast",
-      "jobs_now": 352,
-      "jobs_before": 328,
-      "delta": 24,
-      "delta_pct": 7.3,
-      "paid_now": 15
-    },
-    {
       "company": "openai",
-      "jobs_now": 838,
-      "jobs_before": 816,
-      "delta": 22,
-      "delta_pct": 2.7,
-      "paid_now": 664
-    },
-    {
-      "company": "brex",
-      "jobs_now": 286,
-      "jobs_before": 268,
-      "delta": 18,
-      "delta_pct": 6.7,
-      "paid_now": 206
+      "jobs_now": 876,
+      "jobs_before": 838,
+      "delta": 38,
+      "delta_pct": 4.5,
+      "paid_now": 682
     },
     {
       "company": "mongodb",
-      "jobs_now": 373,
-      "jobs_before": 356,
-      "delta": 17,
-      "delta_pct": 4.8,
-      "paid_now": 137
-    },
-    {
-      "company": "contentful",
-      "jobs_now": 45,
-      "jobs_before": 29,
-      "delta": 16,
-      "delta_pct": 55.2,
-      "paid_now": 23
-    },
-    {
-      "company": "stripe",
-      "jobs_now": 774,
-      "jobs_before": 758,
-      "delta": 16,
-      "delta_pct": 2.1,
-      "paid_now": 20
-    },
-    {
-      "company": "robinhood",
-      "jobs_now": 165,
-      "jobs_before": 150,
-      "delta": 15,
-      "delta_pct": 10.0,
-      "paid_now": 134
-    },
-    {
-      "company": "flexport",
-      "jobs_now": 202,
-      "jobs_before": 188,
-      "delta": 14,
-      "delta_pct": 7.4,
-      "paid_now": 74
-    },
-    {
-      "company": "kong",
-      "jobs_now": 109,
-      "jobs_before": 99,
-      "delta": 10,
-      "delta_pct": 10.1,
-      "paid_now": 65
-    },
-    {
-      "company": "ramp",
-      "jobs_now": 179,
-      "jobs_before": 169,
-      "delta": 10,
-      "delta_pct": 5.9,
-      "paid_now": 172
-    },
-    {
-      "company": "notion",
-      "jobs_now": 163,
-      "jobs_before": 154,
-      "delta": 9,
-      "delta_pct": 5.8,
-      "paid_now": 0
-    },
-    {
-      "company": "onetrust",
-      "jobs_now": 81,
-      "jobs_before": 73,
-      "delta": 8,
-      "delta_pct": 11.0,
-      "paid_now": 43
-    },
-    {
-      "company": "omadahealth",
-      "jobs_now": 24,
-      "jobs_before": 17,
-      "delta": 7,
-      "delta_pct": 41.2,
-      "paid_now": 2
-    },
-    {
-      "company": "siteminder",
-      "jobs_now": 27,
-      "jobs_before": 20,
-      "delta": 7,
-      "delta_pct": 35.0,
-      "paid_now": 3
-    },
-    {
-      "company": "supabase",
-      "jobs_now": 77,
-      "jobs_before": 70,
-      "delta": 7,
-      "delta_pct": 10.0,
-      "paid_now": 1
-    },
-    {
-      "company": "tripadvisor",
-      "jobs_now": 14,
-      "jobs_before": 7,
-      "delta": 7,
-      "delta_pct": 100.0,
-      "paid_now": 0
-    },
-    {
-      "company": "alan",
-      "jobs_now": 137,
-      "jobs_before": 131,
-      "delta": 6,
-      "delta_pct": 4.6,
-      "paid_now": 6
-    },
-    {
-      "company": "gitlab",
-      "jobs_now": 251,
-      "jobs_before": 245,
-      "delta": 6,
-      "delta_pct": 2.4,
-      "paid_now": 112
-    },
-    {
-      "company": "intercom",
-      "jobs_now": 114,
-      "jobs_before": 108,
-      "delta": 6,
-      "delta_pct": 5.6,
-      "paid_now": 34
-    },
-    {
-      "company": "lyrahealth",
-      "jobs_now": 481,
-      "jobs_before": 475,
-      "delta": 6,
-      "delta_pct": 1.3,
-      "paid_now": 62
+      "jobs_now": 400,
+      "jobs_before": 373,
+      "delta": 27,
+      "delta_pct": 7.2,
+      "paid_now": 148
     },
     {
       "company": "n8n",
-      "jobs_now": 55,
-      "jobs_before": 49,
-      "delta": 6,
-      "delta_pct": 12.2,
-      "paid_now": 9
+      "jobs_now": 77,
+      "jobs_before": 55,
+      "delta": 22,
+      "delta_pct": 40.0,
+      "paid_now": 13
     },
     {
-      "company": "airbyte",
-      "jobs_now": 14,
-      "jobs_before": 9,
-      "delta": 5,
-      "delta_pct": 55.6,
-      "paid_now": 12
+      "company": "tide",
+      "jobs_now": 94,
+      "jobs_before": 72,
+      "delta": 22,
+      "delta_pct": 30.6,
+      "paid_now": 13
+    },
+    {
+      "company": "airwallex",
+      "jobs_now": 500,
+      "jobs_before": 480,
+      "delta": 20,
+      "delta_pct": 4.2,
+      "paid_now": 156
+    },
+    {
+      "company": "intercom",
+      "jobs_now": 134,
+      "jobs_before": 114,
+      "delta": 20,
+      "delta_pct": 17.5,
+      "paid_now": 45
     },
     {
       "company": "clickhouse",
-      "jobs_now": 181,
-      "jobs_before": 176,
-      "delta": 5,
-      "delta_pct": 2.8,
-      "paid_now": 85
+      "jobs_now": 198,
+      "jobs_before": 181,
+      "delta": 17,
+      "delta_pct": 9.4,
+      "paid_now": 106
     },
     {
-      "company": "snowflake",
-      "jobs_now": 371,
-      "jobs_before": 366,
-      "delta": 5,
-      "delta_pct": 1.4,
-      "paid_now": 239
+      "company": "hopper",
+      "jobs_now": 33,
+      "jobs_before": 17,
+      "delta": 16,
+      "delta_pct": 94.1,
+      "paid_now": 29
     },
     {
-      "company": "workato",
-      "jobs_now": 60,
-      "jobs_before": 55,
-      "delta": 5,
-      "delta_pct": 9.1,
-      "paid_now": 1
-    },
-    {
-      "company": "airtable",
-      "jobs_now": 9,
-      "jobs_before": 5,
-      "delta": 4,
-      "delta_pct": 80.0,
-      "paid_now": 0
-    },
-    {
-      "company": "cleo",
-      "jobs_now": 12,
-      "jobs_before": 8,
-      "delta": 4,
-      "delta_pct": 50.0,
-      "paid_now": 7
+      "company": "braze",
+      "jobs_now": 350,
+      "jobs_before": 335,
+      "delta": 15,
+      "delta_pct": 4.5,
+      "paid_now": 257
     },
     {
       "company": "cloudbeds",
-      "jobs_now": 39,
-      "jobs_before": 35,
-      "delta": 4,
-      "delta_pct": 11.4,
+      "jobs_now": 53,
+      "jobs_before": 39,
+      "delta": 14,
+      "delta_pct": 35.9,
       "paid_now": 0
     },
     {
-      "company": "complyadvantage",
-      "jobs_now": 19,
-      "jobs_before": 15,
-      "delta": 4,
-      "delta_pct": 26.7,
-      "paid_now": 6
+      "company": "fireblocks",
+      "jobs_now": 35,
+      "jobs_before": 21,
+      "delta": 14,
+      "delta_pct": 66.7,
+      "paid_now": 9
     },
     {
-      "company": "lightningai",
-      "jobs_now": 51,
-      "jobs_before": 47,
-      "delta": 4,
-      "delta_pct": 8.5,
-      "paid_now": 48
+      "company": "qonto",
+      "jobs_now": 68,
+      "jobs_before": 55,
+      "delta": 13,
+      "delta_pct": 23.6,
+      "paid_now": 3
+    },
+    {
+      "company": "instacart",
+      "jobs_now": 97,
+      "jobs_before": 85,
+      "delta": 12,
+      "delta_pct": 14.1,
+      "paid_now": 86
+    },
+    {
+      "company": "gusto",
+      "jobs_now": 86,
+      "jobs_before": 75,
+      "delta": 11,
+      "delta_pct": 14.7,
+      "paid_now": 13
+    },
+    {
+      "company": "spotify",
+      "jobs_now": 97,
+      "jobs_before": 86,
+      "delta": 11,
+      "delta_pct": 12.8,
+      "paid_now": 1
+    },
+    {
+      "company": "jfrog",
+      "jobs_now": 83,
+      "jobs_before": 73,
+      "delta": 10,
+      "delta_pct": 13.7,
+      "paid_now": 27
+    },
+    {
+      "company": "modal",
+      "jobs_now": 53,
+      "jobs_before": 43,
+      "delta": 10,
+      "delta_pct": 23.3,
+      "paid_now": 52
+    },
+    {
+      "company": "siteminder",
+      "jobs_now": 37,
+      "jobs_before": 27,
+      "delta": 10,
+      "delta_pct": 37.0,
+      "paid_now": 3
+    },
+    {
+      "company": "baseten",
+      "jobs_now": 111,
+      "jobs_before": 102,
+      "delta": 9,
+      "delta_pct": 8.8,
+      "paid_now": 104
+    },
+    {
+      "company": "deliveroo",
+      "jobs_now": 193,
+      "jobs_before": 184,
+      "delta": 9,
+      "delta_pct": 4.9,
+      "paid_now": 15
+    },
+    {
+      "company": "mavenclinic",
+      "jobs_now": 36,
+      "jobs_before": 27,
+      "delta": 9,
+      "delta_pct": 33.3,
+      "paid_now": 32
+    },
+    {
+      "company": "notion",
+      "jobs_now": 172,
+      "jobs_before": 163,
+      "delta": 9,
+      "delta_pct": 5.5,
+      "paid_now": 0
     },
     {
       "company": "perplexity",
-      "jobs_now": 141,
-      "jobs_before": 137,
-      "delta": 4,
-      "delta_pct": 2.9,
-      "paid_now": 120
+      "jobs_now": 150,
+      "jobs_before": 141,
+      "delta": 9,
+      "delta_pct": 6.4,
+      "paid_now": 128
     },
     {
-      "company": "riskified",
-      "jobs_now": 42,
-      "jobs_before": 38,
-      "delta": 4,
-      "delta_pct": 10.5,
-      "paid_now": 14
+      "company": "sofi",
+      "jobs_now": 57,
+      "jobs_before": 48,
+      "delta": 9,
+      "delta_pct": 18.8,
+      "paid_now": 54
     },
     {
-      "company": "samsara",
-      "jobs_now": 301,
-      "jobs_before": 297,
-      "delta": 4,
-      "delta_pct": 1.3,
-      "paid_now": 44
-    },
-    {
-      "company": "trading212",
-      "jobs_now": 62,
-      "jobs_before": 58,
-      "delta": 4,
-      "delta_pct": 6.9,
+      "company": "sumup",
+      "jobs_now": 332,
+      "jobs_before": 323,
+      "delta": 9,
+      "delta_pct": 2.8,
       "paid_now": 0
     },
     {
-      "company": "coinbase",
-      "jobs_now": 247,
-      "jobs_before": 244,
-      "delta": 3,
-      "delta_pct": 1.2,
-      "paid_now": 205
-    },
-    {
-      "company": "dave",
-      "jobs_now": 12,
-      "jobs_before": 9,
-      "delta": 3,
-      "delta_pct": 33.3,
+      "company": "cognition",
+      "jobs_now": 120,
+      "jobs_before": 112,
+      "delta": 8,
+      "delta_pct": 7.1,
       "paid_now": 12
     },
     {
-      "company": "faire",
-      "jobs_now": 70,
-      "jobs_before": 67,
-      "delta": 3,
-      "delta_pct": 4.5,
-      "paid_now": 68
+      "company": "tailscale",
+      "jobs_now": 87,
+      "jobs_before": 79,
+      "delta": 8,
+      "delta_pct": 10.1,
+      "paid_now": 82
     },
     {
-      "company": "gocardless",
-      "jobs_now": 29,
-      "jobs_before": 26,
-      "delta": 3,
-      "delta_pct": 11.5,
-      "paid_now": 26
+      "company": "datadog",
+      "jobs_now": 373,
+      "jobs_before": 366,
+      "delta": 7,
+      "delta_pct": 1.9,
+      "paid_now": 0
     },
     {
-      "company": "hootsuite",
-      "jobs_now": 12,
-      "jobs_before": 9,
-      "delta": 3,
-      "delta_pct": 33.3,
+      "company": "smartsheet",
+      "jobs_now": 79,
+      "jobs_before": 73,
+      "delta": 6,
+      "delta_pct": 8.2,
+      "paid_now": 37
+    },
+    {
+      "company": "snowflake",
+      "jobs_now": 377,
+      "jobs_before": 371,
+      "delta": 6,
+      "delta_pct": 1.6,
+      "paid_now": 232
+    },
+    {
+      "company": "temporal",
+      "jobs_now": 90,
+      "jobs_before": 84,
+      "delta": 6,
+      "delta_pct": 7.1,
+      "paid_now": 88
+    },
+    {
+      "company": "appfolio",
+      "jobs_now": 40,
+      "jobs_before": 35,
+      "delta": 5,
+      "delta_pct": 14.3,
+      "paid_now": 35
+    },
+    {
+      "company": "carta",
+      "jobs_now": 81,
+      "jobs_before": 76,
+      "delta": 5,
+      "delta_pct": 6.6,
       "paid_now": 4
+    },
+    {
+      "company": "chime",
+      "jobs_now": 76,
+      "jobs_before": 71,
+      "delta": 5,
+      "delta_pct": 7.0,
+      "paid_now": 75
+    },
+    {
+      "company": "galileo",
+      "jobs_now": 16,
+      "jobs_before": 11,
+      "delta": 5,
+      "delta_pct": 45.5,
+      "paid_now": 6
+    },
+    {
+      "company": "hex",
+      "jobs_now": 45,
+      "jobs_before": 40,
+      "delta": 5,
+      "delta_pct": 12.5,
+      "paid_now": 45
+    },
+    {
+      "company": "hyperbolic",
+      "jobs_now": 25,
+      "jobs_before": 20,
+      "delta": 5,
+      "delta_pct": 25.0,
+      "paid_now": 4
+    },
+    {
+      "company": "kong",
+      "jobs_now": 114,
+      "jobs_before": 109,
+      "delta": 5,
+      "delta_pct": 4.6,
+      "paid_now": 70
+    },
+    {
+      "company": "span",
+      "jobs_now": 31,
+      "jobs_before": 26,
+      "delta": 5,
+      "delta_pct": 19.2,
+      "paid_now": 23
+    },
+    {
+      "company": "supabase",
+      "jobs_now": 82,
+      "jobs_before": 77,
+      "delta": 5,
+      "delta_pct": 6.5,
+      "paid_now": 1
     }
   ],
   "companies": [
     {
       "company": "anthropic",
-      "n": 570,
-      "median": 345000,
-      "p25": 282500,
+      "n": 542,
+      "median": 352500,
+      "p25": 287500,
       "p75": 415000
     },
     {
       "company": "galileo",
-      "n": 5,
-      "median": 315000,
+      "n": 6,
+      "median": 313750,
       "p25": 312500,
       "p75": 350000
     },
     {
       "company": "openai",
-      "n": 664,
+      "n": 682,
       "median": 307500,
-      "p25": 247000,
+      "p25": 249500,
       "p75": 366000
+    },
+    {
+      "company": "hyperbolic",
+      "n": 4,
+      "median": 290000,
+      "p25": 290000,
+      "p75": 290000
+    },
+    {
+      "company": "perplexity",
+      "n": 128,
+      "median": 252500,
+      "p25": 200000,
+      "p75": 312500
     },
     {
       "company": "character",
@@ -1521,46 +1494,32 @@
       "p75": 275000
     },
     {
-      "company": "perplexity",
-      "n": 120,
-      "median": 247500,
-      "p25": 195000,
-      "p75": 312500
-    },
-    {
-      "company": "cohere",
-      "n": 86,
-      "median": 245731,
-      "p25": 180000,
-      "p75": 275260
-    },
-    {
-      "company": "vercel",
-      "n": 68,
-      "median": 245000,
-      "p25": 195500,
-      "p75": 260000
+      "company": "dave",
+      "n": 9,
+      "median": 249000,
+      "p25": 238500,
+      "p75": 268000
     },
     {
       "company": "baseten",
-      "n": 97,
-      "median": 245000,
-      "p25": 205000,
+      "n": 104,
+      "median": 247500,
+      "p25": 215000,
       "p75": 247500
     },
     {
-      "company": "render",
-      "n": 36,
-      "median": 242000,
-      "p25": 230000,
-      "p75": 259000
+      "company": "vercel",
+      "n": 67,
+      "median": 245000,
+      "p25": 185500,
+      "p75": 260000
     },
     {
       "company": "vanta",
-      "n": 48,
-      "median": 240500,
+      "n": 33,
+      "median": 243500,
       "p25": 212000,
-      "p75": 265000
+      "p75": 283000
     },
     {
       "company": "anyscale",
@@ -1570,25 +1529,60 @@
       "p75": 262500
     },
     {
+      "company": "render",
+      "n": 38,
+      "median": 239750,
+      "p25": 230000,
+      "p75": 259000
+    },
+    {
+      "company": "cohere",
+      "n": 85,
+      "median": 236832,
+      "p25": 178940,
+      "p75": 275427
+    },
+    {
       "company": "faire",
       "n": 68,
-      "median": 232750,
-      "p25": 175750,
+      "median": 234500,
+      "p25": 194750,
       "p75": 256500
     },
     {
+      "company": "hex",
+      "n": 45,
+      "median": 232500,
+      "p25": 184000,
+      "p75": 254375
+    },
+    {
+      "company": "togetherai",
+      "n": 48,
+      "median": 232500,
+      "p25": 187500,
+      "p75": 265000
+    },
+    {
       "company": "figma",
-      "n": 82,
+      "n": 83,
       "median": 232500,
       "p25": 198000,
       "p75": 264500
     },
     {
       "company": "launchdarkly",
-      "n": 22,
-      "median": 227735,
-      "p25": 162080,
+      "n": 20,
+      "median": 230585,
+      "p25": 181555,
       "p75": 319940
+    },
+    {
+      "company": "scaleai",
+      "n": 113,
+      "median": 228600,
+      "p25": 188600,
+      "p75": 270000
     },
     {
       "company": "roboflow",
@@ -1598,18 +1592,39 @@
       "p75": 225000
     },
     {
-      "company": "latitude",
-      "n": 14,
-      "median": 224000,
-      "p25": 200000,
-      "p75": 230204
+      "company": "modal",
+      "n": 52,
+      "median": 225000,
+      "p25": 190000,
+      "p75": 260000
     },
     {
-      "company": "hex",
-      "n": 40,
-      "median": 223562,
-      "p25": 180000,
-      "p75": 247500
+      "company": "omni",
+      "n": 24,
+      "median": 224879,
+      "p25": 205000,
+      "p75": 270000
+    },
+    {
+      "company": "assemblyai",
+      "n": 12,
+      "median": 224788,
+      "p25": 195000,
+      "p75": 270000
+    },
+    {
+      "company": "latitude",
+      "n": 11,
+      "median": 224000,
+      "p25": 200000,
+      "p75": 272800
+    },
+    {
+      "company": "gridmaticinc",
+      "n": 6,
+      "median": 223750,
+      "p25": 222500,
+      "p75": 225000
     },
     {
       "company": "demandbase",
@@ -1619,207 +1634,151 @@
       "p75": 258000
     },
     {
-      "company": "gridmaticinc",
-      "n": 7,
-      "median": 222500,
-      "p25": 222500,
-      "p75": 225000
-    },
-    {
-      "company": "scaleai",
-      "n": 113,
-      "median": 221720,
-      "p25": 192600,
-      "p75": 267300
-    },
-    {
-      "company": "modal",
-      "n": 42,
-      "median": 220000,
-      "p25": 192500,
-      "p75": 260000
-    },
-    {
-      "company": "togetherai",
-      "n": 43,
-      "median": 220000,
-      "p25": 187500,
-      "p75": 260000
-    },
-    {
-      "company": "headway",
-      "n": 84,
-      "median": 219750,
-      "p25": 171000,
-      "p75": 250650
-    },
-    {
-      "company": "databricks",
-      "n": 450,
-      "median": 216104,
-      "p25": 195500,
-      "p75": 253316
-    },
-    {
       "company": "kong",
-      "n": 65,
-      "median": 215512,
-      "p25": 136500,
+      "n": 70,
+      "median": 222825,
+      "p25": 138380,
       "p75": 315000
     },
     {
-      "company": "airbyte",
-      "n": 12,
-      "median": 215500,
-      "p25": 119000,
-      "p75": 224416
-    },
-    {
-      "company": "llamaindex",
-      "n": 4,
-      "median": 215000,
-      "p25": 215000,
-      "p75": 215000
-    },
-    {
-      "company": "ramp",
-      "n": 172,
-      "median": 213000,
-      "p25": 153000,
-      "p75": 255000
-    },
-    {
-      "company": "mavenclinic",
-      "n": 24,
-      "median": 212750,
-      "p25": 162000,
-      "p75": 242500
-    },
-    {
-      "company": "deepgram",
-      "n": 47,
-      "median": 212500,
-      "p25": 187500,
-      "p75": 243500
-    },
-    {
-      "company": "mintlify",
-      "n": 8,
-      "median": 212500,
-      "p25": 190000,
-      "p75": 250000
-    },
-    {
-      "company": "plaid",
-      "n": 136,
-      "median": 212400,
-      "p25": 175200,
-      "p75": 244700
-    },
-    {
-      "company": "forter",
-      "n": 5,
-      "median": 212000,
-      "p25": 147500,
-      "p75": 221500
-    },
-    {
-      "company": "snowflake",
-      "n": 239,
-      "median": 210700,
-      "p25": 171100,
-      "p75": 287600
-    },
-    {
-      "company": "omni",
-      "n": 25,
-      "median": 210000,
-      "p25": 190000,
-      "p75": 270000
-    },
-    {
-      "company": "sentry",
-      "n": 39,
-      "median": 210000,
-      "p25": 166118,
-      "p75": 295000
-    },
-    {
-      "company": "labelbox",
-      "n": 9,
-      "median": 210000,
-      "p25": 170000,
-      "p75": 220000
+      "company": "headway",
+      "n": 79,
+      "median": 222500,
+      "p25": 184500,
+      "p75": 243900
     },
     {
       "company": "linear",
-      "n": 13,
-      "median": 209500,
+      "n": 10,
+      "median": 218750,
       "p25": 168750,
       "p75": 244125
     },
     {
-      "company": "amplitude",
-      "n": 9,
-      "median": 209000,
-      "p25": 201500,
-      "p75": 266500
+      "company": "ramp",
+      "n": 174,
+      "median": 216112,
+      "p25": 154500,
+      "p75": 255000
     },
     {
-      "company": "prefect",
-      "n": 4,
-      "median": 208750,
-      "p25": 184000,
-      "p75": 233500
+      "company": "databricks",
+      "n": 458,
+      "median": 216104,
+      "p25": 195500,
+      "p75": 251008
     },
     {
-      "company": "zapier",
-      "n": 10,
-      "median": 207800,
-      "p25": 155000,
-      "p75": 217700
-    },
-    {
-      "company": "brex",
-      "n": 206,
-      "median": 207000,
-      "p25": 142375,
-      "p75": 262500
-    },
-    {
-      "company": "assemblyai",
+      "company": "airbyte",
       "n": 14,
-      "median": 205765,
-      "p25": 140000,
-      "p75": 270000
+      "median": 215500,
+      "p25": 119000,
+      "p75": 238500
     },
     {
-      "company": "chargepoint",
-      "n": 20,
-      "median": 203977,
-      "p25": 170000,
-      "p75": 215000
+      "company": "langchain",
+      "n": 81,
+      "median": 215000,
+      "p25": 190000,
+      "p75": 272500
     },
     {
-      "company": "adyen",
-      "n": 78,
-      "median": 203750,
+      "company": "deepgram",
+      "n": 32,
+      "median": 214500,
+      "p25": 187000,
+      "p75": 243500
+    },
+    {
+      "company": "pinecone",
+      "n": 8,
+      "median": 214250,
+      "p25": 190000,
+      "p75": 230000
+    },
+    {
+      "company": "zocdoc",
+      "n": 43,
+      "median": 213500,
+      "p25": 190000,
+      "p75": 235000
+    },
+    {
+      "company": "plaid",
+      "n": 140,
+      "median": 210000,
+      "p25": 168100,
+      "p75": 253200
+    },
+    {
+      "company": "snyk",
+      "n": 23,
+      "median": 210000,
+      "p25": 144000,
+      "p75": 315000
+    },
+    {
+      "company": "labelbox",
+      "n": 11,
+      "median": 210000,
       "p25": 170000,
-      "p75": 229000
+      "p75": 250000
+    },
+    {
+      "company": "amplitude",
+      "n": 10,
+      "median": 209250,
+      "p25": 201500,
+      "p75": 288000
     },
     {
       "company": "intercom",
-      "n": 34,
-      "median": 203687,
-      "p25": 163750,
-      "p75": 275512
+      "n": 45,
+      "median": 208500,
+      "p25": 169850,
+      "p75": 256500
     },
     {
-      "company": "mercury",
-      "n": 78,
-      "median": 203100,
-      "p25": 151400,
-      "p75": 225800
+      "company": "snowflake",
+      "n": 232,
+      "median": 208112,
+      "p25": 166500,
+      "p75": 283000
+    },
+    {
+      "company": "sentry",
+      "n": 40,
+      "median": 207500,
+      "p25": 165000,
+      "p75": 295000
+    },
+    {
+      "company": "6sense",
+      "n": 20,
+      "median": 206695,
+      "p25": 175224,
+      "p75": 230175
+    },
+    {
+      "company": "mesh",
+      "n": 18,
+      "median": 205000,
+      "p25": 190000,
+      "p75": 264500
+    },
+    {
+      "company": "narvar",
+      "n": 5,
+      "median": 205000,
+      "p25": 191000,
+      "p75": 224000
+    },
+    {
+      "company": "brex",
+      "n": 190,
+      "median": 203824,
+      "p25": 142375,
+      "p75": 249165
     },
     {
       "company": "encord",
@@ -1829,59 +1788,38 @@
       "p75": 205000
     },
     {
-      "company": "zocdoc",
-      "n": 46,
-      "median": 202500,
-      "p25": 169550,
-      "p75": 225000
-    },
-    {
-      "company": "tailscale",
-      "n": 74,
-      "median": 201000,
-      "p25": 172190,
-      "p75": 260630
-    },
-    {
-      "company": "mixpanel",
-      "n": 8,
-      "median": 200750,
-      "p25": 143500,
-      "p75": 200750
-    },
-    {
-      "company": "stripe",
-      "n": 20,
-      "median": 200449,
-      "p25": 182818,
-      "p75": 239530
-    },
-    {
-      "company": "6sense",
-      "n": 20,
-      "median": 200222,
-      "p25": 163297,
-      "p75": 228334
-    },
-    {
-      "company": "coinbase",
-      "n": 205,
-      "median": 200078,
-      "p25": 161968,
-      "p75": 225792
+      "company": "chargepoint",
+      "n": 17,
+      "median": 200950,
+      "p25": 149500,
+      "p75": 212054
     },
     {
       "company": "airwallex",
-      "n": 139,
-      "median": 200000,
+      "n": 156,
+      "median": 200750,
       "p25": 165000,
       "p75": 240000
     },
     {
-      "company": "cognition",
-      "n": 9,
+      "company": "mixpanel",
+      "n": 10,
+      "median": 200750,
+      "p25": 143500,
+      "p75": 211250
+    },
+    {
+      "company": "clickup",
+      "n": 34,
       "median": 200000,
-      "p25": 155000,
+      "p25": 165000,
+      "p75": 225000
+    },
+    {
+      "company": "cognition",
+      "n": 12,
+      "median": 200000,
+      "p25": 170000,
       "p75": 202500
     },
     {
@@ -1892,25 +1830,25 @@
       "p75": 200000
     },
     {
-      "company": "elliptic",
-      "n": 6,
-      "median": 198500,
-      "p25": 137500,
-      "p75": 250000
+      "company": "tailscale",
+      "n": 82,
+      "median": 199000,
+      "p25": 167500,
+      "p75": 245890
     },
     {
-      "company": "dataiku",
-      "n": 4,
-      "median": 198250,
-      "p25": 165000,
-      "p75": 231500
+      "company": "stripe",
+      "n": 14,
+      "median": 198083,
+      "p25": 155000,
+      "p75": 220643
     },
     {
-      "company": "pinecone",
-      "n": 6,
-      "median": 197500,
-      "p25": 177500,
-      "p75": 223500
+      "company": "zapier",
+      "n": 9,
+      "median": 197900,
+      "p25": 155000,
+      "p75": 217700
     },
     {
       "company": "zilliz",
@@ -1921,38 +1859,45 @@
     },
     {
       "company": "writer",
-      "n": 34,
-      "median": 197275,
+      "n": 33,
+      "median": 197050,
       "p25": 177000,
       "p75": 228400
     },
     {
       "company": "clickhouse",
-      "n": 85,
+      "n": 106,
       "median": 196500,
-      "p25": 189000,
-      "p75": 240000
+      "p25": 190000,
+      "p75": 227500
     },
     {
-      "company": "descript",
-      "n": 8,
-      "median": 196250,
-      "p25": 162500,
-      "p75": 225000
+      "company": "coinbase",
+      "n": 204,
+      "median": 196285,
+      "p25": 152440,
+      "p75": 225792
     },
     {
-      "company": "snyk",
-      "n": 26,
+      "company": "adyen",
+      "n": 83,
       "median": 195500,
-      "p25": 127500,
-      "p75": 315000
+      "p25": 170000,
+      "p75": 229000
     },
     {
-      "company": "clickup",
-      "n": 34,
-      "median": 195000,
-      "p25": 162500,
-      "p75": 225000
+      "company": "elliptic",
+      "n": 8,
+      "median": 193750,
+      "p25": 175000,
+      "p75": 202000
+    },
+    {
+      "company": "ripple",
+      "n": 59,
+      "median": 193500,
+      "p25": 153000,
+      "p75": 260000
     },
     {
       "company": "typeface",
@@ -1969,116 +1914,123 @@
       "p75": 225000
     },
     {
-      "company": "fivetran",
-      "n": 148,
-      "median": 192410,
-      "p25": 157561,
-      "p75": 226986
+      "company": "cockroachlabs",
+      "n": 8,
+      "median": 191475,
+      "p25": 163500,
+      "p75": 207500
+    },
+    {
+      "company": "prefect",
+      "n": 4,
+      "median": 191000,
+      "p25": 184000,
+      "p75": 198000
+    },
+    {
+      "company": "lightningai",
+      "n": 43,
+      "median": 190000,
+      "p25": 152500,
+      "p75": 202500
+    },
+    {
+      "company": "mintlify",
+      "n": 5,
+      "median": 190000,
+      "p25": 155000,
+      "p75": 220000
+    },
+    {
+      "company": "mercury",
+      "n": 66,
+      "median": 189300,
+      "p25": 149200,
+      "p75": 225800
     },
     {
       "company": "affirm",
-      "n": 183,
-      "median": 190378,
+      "n": 188,
+      "median": 188619,
       "p25": 158000,
       "p75": 225000
     },
     {
-      "company": "lightningai",
-      "n": 48,
-      "median": 190000,
-      "p25": 161292,
-      "p75": 202500
+      "company": "planetscale",
+      "n": 7,
+      "median": 187500,
+      "p25": 185000,
+      "p75": 195000
     },
     {
-      "company": "dave",
-      "n": 12,
-      "median": 190000,
-      "p25": 165000,
-      "p75": 238500
-    },
-    {
-      "company": "mesh",
-      "n": 15,
-      "median": 190000,
-      "p25": 190000,
-      "p75": 260000
-    },
-    {
-      "company": "ripple",
-      "n": 58,
-      "median": 189500,
-      "p25": 155000,
-      "p75": 254000
+      "company": "forter",
+      "n": 6,
+      "median": 187250,
+      "p25": 147500,
+      "p75": 221500
     },
     {
       "company": "rain",
-      "n": 45,
-      "median": 187500,
+      "n": 46,
+      "median": 186250,
       "p25": 147946,
       "p75": 225000
     },
     {
-      "company": "planetscale",
-      "n": 11,
-      "median": 187500,
-      "p25": 175000,
-      "p75": 205000
-    },
-    {
-      "company": "chime",
-      "n": 70,
-      "median": 187000,
-      "p25": 158500,
-      "p75": 237000
-    },
-    {
       "company": "temporal",
-      "n": 82,
-      "median": 186347,
-      "p25": 156325,
+      "n": 88,
+      "median": 185900,
+      "p25": 152100,
       "p75": 223925
     },
     {
-      "company": "wrike",
-      "n": 6,
-      "median": 184500,
-      "p25": 125000,
-      "p75": 277500
+      "company": "hopper",
+      "n": 29,
+      "median": 185000,
+      "p25": 157888,
+      "p75": 225000
     },
     {
-      "company": "cockroachlabs",
-      "n": 9,
-      "median": 183450,
-      "p25": 155000,
+      "company": "fivetran",
+      "n": 158,
+      "median": 183119,
+      "p25": 152955,
       "p75": 207500
+    },
+    {
+      "company": "starburst",
+      "n": 22,
+      "median": 182500,
+      "p25": 140000,
+      "p75": 205000
+    },
+    {
+      "company": "llamaindex",
+      "n": 4,
+      "median": 182500,
+      "p25": 150000,
+      "p75": 215000
+    },
+    {
+      "company": "chime",
+      "n": 75,
+      "median": 181000,
+      "p25": 158500,
+      "p75": 237000
     },
     {
       "company": "robinhood",
       "n": 134,
       "median": 180500,
-      "p25": 153000,
+      "p25": 166500,
       "p75": 213000
     },
     {
-      "company": "starburst",
-      "n": 21,
+      "company": "buildkite",
+      "n": 5,
       "median": 180000,
-      "p25": 140000,
-      "p75": 202500
-    },
-    {
-      "company": "attio",
-      "n": 13,
-      "median": 180000,
-      "p25": 145427,
+      "p25": 157500,
       "p75": 210000
-    },
-    {
-      "company": "block",
-      "n": 4,
-      "median": 179815,
-      "p25": 145080,
-      "p75": 214550
     },
     {
       "company": "openspace",
@@ -2088,39 +2040,46 @@
       "p75": 190000
     },
     {
-      "company": "sofi",
-      "n": 46,
-      "median": 176700,
-      "p25": 133952,
-      "p75": 226200
+      "company": "mavenclinic",
+      "n": 32,
+      "median": 178000,
+      "p25": 139000,
+      "p75": 240500
     },
     {
       "company": "instacart",
-      "n": 79,
-      "median": 174750,
-      "p25": 144000,
+      "n": 86,
+      "median": 175250,
+      "p25": 148000,
       "p75": 236250
     },
     {
-      "company": "gitlab",
-      "n": 112,
-      "median": 172750,
-      "p25": 140600,
-      "p75": 206000
+      "company": "circleci",
+      "n": 14,
+      "median": 175250,
+      "p25": 152500,
+      "p75": 230000
     },
     {
-      "company": "doxel",
-      "n": 10,
-      "median": 172500,
-      "p25": 110000,
-      "p75": 197500
+      "company": "modernhealth",
+      "n": 3,
+      "median": 174850,
+      "p25": 153900,
+      "p75": 187845
     },
     {
       "company": "alloy",
-      "n": 28,
-      "median": 171500,
+      "n": 29,
+      "median": 172500,
       "p25": 158000,
-      "p75": 200000
+      "p75": 214500
+    },
+    {
+      "company": "sofi",
+      "n": 54,
+      "median": 171825,
+      "p25": 128800,
+      "p75": 221850
     },
     {
       "company": "sift",
@@ -2131,276 +2090,318 @@
     },
     {
       "company": "immuta",
-      "n": 10,
+      "n": 8,
       "median": 170000,
-      "p25": 132500,
-      "p75": 197649
+      "p25": 159500,
+      "p75": 195823
     },
     {
       "company": "gemini",
-      "n": 17,
+      "n": 16,
       "median": 170000,
       "p25": 157250,
       "p75": 204000
     },
     {
-      "company": "asana",
-      "n": 73,
-      "median": 169000,
-      "p25": 140139,
-      "p75": 225500
-    },
-    {
       "company": "outreach",
       "n": 10,
       "median": 168750,
-      "p25": 117500,
+      "p25": 122500,
       "p75": 230000
     },
     {
-      "company": "buildkite",
-      "n": 4,
+      "company": "secureframe",
+      "n": 10,
       "median": 168750,
-      "p25": 157500,
-      "p75": 180000
+      "p25": 120000,
+      "p75": 260000
+    },
+    {
+      "company": "asana",
+      "n": 69,
+      "median": 167000,
+      "p25": 138845,
+      "p75": 225500
+    },
+    {
+      "company": "circle",
+      "n": 4,
+      "median": 166500,
+      "p25": 162000,
+      "p75": 171000
+    },
+    {
+      "company": "poshmark",
+      "n": 12,
+      "median": 166169,
+      "p25": 114948,
+      "p75": 175000
+    },
+    {
+      "company": "attio",
+      "n": 12,
+      "median": 165316,
+      "p25": 145000,
+      "p75": 205000
     },
     {
       "company": "squarespace",
-      "n": 15,
-      "median": 167750,
-      "p25": 130245,
-      "p75": 214250
+      "n": 18,
+      "median": 165125,
+      "p25": 129058,
+      "p75": 234500
     },
     {
       "company": "tia",
       "n": 13,
       "median": 165000,
       "p25": 117882,
-      "p75": 165000
+      "p75": 199680
     },
     {
       "company": "jfrog",
-      "n": 24,
+      "n": 27,
       "median": 165000,
-      "p25": 102500,
+      "p25": 97500,
       "p75": 195000
     },
     {
-      "company": "klaviyo",
-      "n": 136,
-      "median": 163476,
-      "p25": 150000,
-      "p75": 185000
+      "company": "dataiku",
+      "n": 5,
+      "median": 165000,
+      "p25": 125000,
+      "p75": 210500
+    },
+    {
+      "company": "gitlab",
+      "n": 114,
+      "median": 163850,
+      "p25": 140100,
+      "p75": 206000
     },
     {
       "company": "smartsheet",
-      "n": 34,
-      "median": 163125,
-      "p25": 127500,
+      "n": 37,
+      "median": 162500,
+      "p25": 146250,
       "p75": 195000
     },
     {
-      "company": "circle",
-      "n": 5,
-      "median": 162000,
-      "p25": 160000,
-      "p75": 171000
+      "company": "descript",
+      "n": 9,
+      "median": 162500,
+      "p25": 152500,
+      "p75": 225000
     },
     {
       "company": "appfolio",
-      "n": 31,
+      "n": 35,
       "median": 161000,
-      "p25": 117000,
-      "p75": 171000
-    },
-    {
-      "company": "secureframe",
-      "n": 15,
-      "median": 160000,
-      "p25": 135000,
-      "p75": 170000
+      "p25": 128700,
+      "p75": 198550
     },
     {
       "company": "fireblocks",
-      "n": 8,
-      "median": 158375,
-      "p25": 105383,
-      "p75": 207500
+      "n": 9,
+      "median": 160375,
+      "p25": 104422,
+      "p75": 178500
     },
     {
-      "company": "circleci",
-      "n": 16,
-      "median": 158000,
-      "p25": 144750,
-      "p75": 185750
-    },
-    {
-      "company": "hopper",
-      "n": 13,
-      "median": 157793,
-      "p25": 126234,
-      "p75": 185000
-    },
-    {
-      "company": "mongodb",
-      "n": 137,
-      "median": 157500,
-      "p25": 124500,
-      "p75": 187000
-    },
-    {
-      "company": "project44",
-      "n": 4,
-      "median": 157500,
-      "p25": 155000,
-      "p75": 160000
+      "company": "klaviyo",
+      "n": 116,
+      "median": 160228,
+      "p25": 135000,
+      "p75": 190000
     },
     {
       "company": "oscar",
-      "n": 170,
-      "median": 157010,
-      "p25": 112012,
+      "n": 165,
+      "median": 159748,
+      "p25": 116321,
       "p75": 208708
     },
     {
+      "company": "collibra",
+      "n": 18,
+      "median": 157500,
+      "p25": 144000,
+      "p75": 189000
+    },
+    {
+      "company": "doxel",
+      "n": 9,
+      "median": 157500,
+      "p25": 110000,
+      "p75": 190000
+    },
+    {
+      "company": "block",
+      "n": 6,
+      "median": 155190,
+      "p25": 107500,
+      "p75": 278600
+    },
+    {
       "company": "span",
-      "n": 19,
+      "n": 23,
       "median": 155000,
       "p25": 140000,
-      "p75": 187500
+      "p75": 182500
     },
     {
-      "company": "poshmark",
-      "n": 14,
-      "median": 154568,
-      "p25": 114948,
-      "p75": 175000
-    },
-    {
-      "company": "algolia",
-      "n": 30,
-      "median": 154528,
-      "p25": 107500,
-      "p75": 173292
-    },
-    {
-      "company": "sardine",
-      "n": 38,
-      "median": 153116,
-      "p25": 110960,
-      "p75": 195000
+      "company": "mongodb",
+      "n": 148,
+      "median": 154000,
+      "p25": 120500,
+      "p75": 187000
     },
     {
       "company": "pagerduty",
-      "n": 33,
+      "n": 36,
       "median": 152700,
-      "p25": 135000,
-      "p75": 184500
-    },
-    {
-      "company": "onetrust",
-      "n": 43,
-      "median": 150938,
-      "p25": 131250,
-      "p75": 174656
+      "p25": 138050,
+      "p75": 175500
     },
     {
       "company": "harnessinc",
       "n": 8,
-      "median": 150625,
+      "median": 151250,
       "p25": 150000,
-      "p75": 151250
+      "p75": 156250
     },
     {
       "company": "cultureamp",
-      "n": 5,
+      "n": 4,
       "median": 150000,
       "p25": 150000,
-      "p75": 217500
+      "p75": 150000
     },
     {
-      "company": "singlestore",
-      "n": 19,
-      "median": 147500,
-      "p25": 120000,
-      "p75": 177500
+      "company": "sardine",
+      "n": 37,
+      "median": 147359,
+      "p25": 110960,
+      "p75": 197500
     },
     {
-      "company": "collibra",
-      "n": 13,
-      "median": 147500,
-      "p25": 144000,
-      "p75": 157500
+      "company": "onetrust",
+      "n": 34,
+      "median": 145594,
+      "p25": 121712,
+      "p75": 174656
     },
     {
-      "company": "15five",
-      "n": 4,
-      "median": 141750,
-      "p25": 127500,
-      "p75": 156000
-    },
-    {
-      "company": "persona",
-      "n": 11,
-      "median": 140000,
-      "p25": 105000,
-      "p75": 175000
-    },
-    {
-      "company": "swordhealth",
-      "n": 38,
-      "median": 136728,
-      "p25": 79472,
-      "p75": 175500
-    },
-    {
-      "company": "commercetools",
-      "n": 9,
-      "median": 135000,
-      "p25": 135000,
-      "p75": 160000
-    },
-    {
-      "company": "koho",
-      "n": 9,
-      "median": 135000,
-      "p25": 122728,
-      "p75": 136754
-    },
-    {
-      "company": "n8n",
-      "n": 9,
-      "median": 133556,
-      "p25": 133556,
-      "p75": 142331
+      "company": "algolia",
+      "n": 25,
+      "median": 144917,
+      "p25": 112500,
+      "p75": 168979
     },
     {
       "company": "toast",
       "n": 15,
-      "median": 132500,
-      "p25": 97684,
-      "p75": 143000
+      "median": 143000,
+      "p25": 132500,
+      "p75": 160000
     },
     {
-      "company": "contentful",
-      "n": 23,
-      "median": 132425,
-      "p25": 118000,
-      "p75": 154700
+      "company": "honehealth",
+      "n": 8,
+      "median": 142500,
+      "p25": 92500,
+      "p75": 180000
     },
     {
-      "company": "virtahealth",
-      "n": 17,
-      "median": 131250,
-      "p25": 101250,
-      "p75": 240000
+      "company": "storyblok",
+      "n": 3,
+      "median": 141000,
+      "p25": 120000,
+      "p75": 199400
+    },
+    {
+      "company": "commercetools",
+      "n": 9,
+      "median": 140000,
+      "p25": 135000,
+      "p75": 160000
+    },
+    {
+      "company": "persona",
+      "n": 10,
+      "median": 138750,
+      "p25": 105000,
+      "p75": 160000
+    },
+    {
+      "company": "elastic",
+      "n": 223,
+      "median": 138000,
+      "p25": 94606,
+      "p75": 171850
+    },
+    {
+      "company": "fourkites",
+      "n": 6,
+      "median": 137500,
+      "p25": 112500,
+      "p75": 150000
+    },
+    {
+      "company": "15five",
+      "n": 5,
+      "median": 136000,
+      "p25": 127500,
+      "p75": 156000
+    },
+    {
+      "company": "koho",
+      "n": 9,
+      "median": 135082,
+      "p25": 108767,
+      "p75": 136836
+    },
+    {
+      "company": "singlestore",
+      "n": 20,
+      "median": 133750,
+      "p25": 107500,
+      "p75": 177500
     },
     {
       "company": "taxbit",
-      "n": 8,
-      "median": 129750,
-      "p25": 118446,
+      "n": 7,
+      "median": 132500,
+      "p25": 127000,
       "p75": 140000
+    },
+    {
+      "company": "contentful",
+      "n": 29,
+      "median": 132425,
+      "p25": 132175,
+      "p75": 168850
+    },
+    {
+      "company": "n8n",
+      "n": 13,
+      "median": 132340,
+      "p25": 132340,
+      "p75": 179971
+    },
+    {
+      "company": "virtahealth",
+      "n": 14,
+      "median": 129625,
+      "p25": 101250,
+      "p75": 202250
+    },
+    {
+      "company": "samsara",
+      "n": 36,
+      "median": 129423,
+      "p25": 111650,
+      "p75": 145389
     },
     {
       "company": "gusto",
@@ -2410,88 +2411,60 @@
       "p75": 172000
     },
     {
-      "company": "fourkites",
-      "n": 8,
-      "median": 127500,
-      "p25": 112500,
-      "p75": 130000
-    },
-    {
-      "company": "lyrahealth",
-      "n": 62,
-      "median": 126000,
-      "p25": 85280,
-      "p75": 170000
-    },
-    {
       "company": "kapitus",
-      "n": 13,
+      "n": 15,
       "median": 125350,
       "p25": 81800,
       "p75": 153400
     },
     {
-      "company": "stockx",
-      "n": 16,
+      "company": "wrike",
+      "n": 7,
       "median": 125000,
-      "p25": 75000,
-      "p75": 125000
+      "p25": 125000,
+      "p75": 242500
     },
     {
-      "company": "elastic",
-      "n": 247,
-      "median": 124395,
-      "p25": 95476,
-      "p75": 171300
+      "company": "talkspace",
+      "n": 9,
+      "median": 125000,
+      "p25": 81000,
+      "p75": 163000
     },
     {
-      "company": "dnb",
-      "n": 18,
-      "median": 120925,
-      "p25": 84990,
-      "p75": 153950
-    },
-    {
-      "company": "storyblok",
-      "n": 4,
-      "median": 120725,
-      "p25": 120000,
-      "p75": 121450
-    },
-    {
-      "company": "shipbobinc",
-      "n": 8,
-      "median": 120100,
-      "p25": 87500,
-      "p75": 135505
+      "company": "salesloft",
+      "n": 9,
+      "median": 125000,
+      "p25": 97500,
+      "p75": 155000
     },
     {
       "company": "braze",
-      "n": 258,
-      "median": 119000,
-      "p25": 86400,
-      "p75": 153815
+      "n": 257,
+      "median": 114000,
+      "p25": 88400,
+      "p75": 149000
     },
     {
-      "company": "honehealth",
-      "n": 8,
-      "median": 118750,
-      "p25": 70000,
-      "p75": 180000
+      "company": "hootsuite",
+      "n": 4,
+      "median": 113500,
+      "p25": 108900,
+      "p75": 118100
     },
     {
       "company": "monzo",
       "n": 4,
-      "median": 114654,
-      "p25": 114516,
-      "p75": 114792
+      "median": 113473,
+      "p25": 113473,
+      "p75": 113473
     },
     {
-      "company": "samsara",
-      "n": 44,
-      "median": 112768,
-      "p25": 102532,
-      "p75": 133055
+      "company": "lyrahealth",
+      "n": 81,
+      "median": 112000,
+      "p25": 80392,
+      "p75": 152000
     },
     {
       "company": "carta",
@@ -2501,60 +2474,60 @@
       "p75": 149174
     },
     {
-      "company": "flexport",
-      "n": 74,
-      "median": 108000,
-      "p25": 79700,
-      "p75": 157410
-    },
-    {
-      "company": "entrata",
-      "n": 18,
-      "median": 105708,
-      "p25": 46550,
-      "p75": 140000
-    },
-    {
-      "company": "complyadvantage",
-      "n": 6,
-      "median": 105000,
-      "p25": 63500,
-      "p75": 170000
-    },
-    {
-      "company": "tide",
-      "n": 11,
-      "median": 104858,
-      "p25": 31899,
-      "p75": 114240
-    },
-    {
-      "company": "salesloft",
-      "n": 8,
-      "median": 100000,
-      "p25": 75000,
-      "p75": 155000
-    },
-    {
       "company": "lightspeed",
-      "n": 4,
-      "median": 100000,
+      "n": 3,
+      "median": 110000,
       "p25": 90000,
       "p75": 110000
     },
     {
-      "company": "hootsuite",
-      "n": 4,
-      "median": 99650,
-      "p25": 81200,
-      "p75": 118100
+      "company": "dnb",
+      "n": 22,
+      "median": 109950,
+      "p25": 74100,
+      "p75": 156000
+    },
+    {
+      "company": "flexport",
+      "n": 69,
+      "median": 108000,
+      "p25": 82500,
+      "p75": 151000
     },
     {
       "company": "zoominfo",
-      "n": 18,
-      "median": 96225,
-      "p25": 74000,
+      "n": 17,
+      "median": 105450,
+      "p25": 83750,
       "p75": 118250
+    },
+    {
+      "company": "tide",
+      "n": 13,
+      "median": 103903,
+      "p25": 94743,
+      "p75": 112707
+    },
+    {
+      "company": "freetrade",
+      "n": 4,
+      "median": 101514,
+      "p25": 91690,
+      "p75": 111338
+    },
+    {
+      "company": "complyadvantage",
+      "n": 7,
+      "median": 100000,
+      "p25": 63500,
+      "p75": 135000
+    },
+    {
+      "company": "wealthsimple",
+      "n": 28,
+      "median": 96627,
+      "p25": 82733,
+      "p75": 121890
     },
     {
       "company": "delfina",
@@ -2564,147 +2537,161 @@
       "p75": 150800
     },
     {
-      "company": "wealthsimple",
-      "n": 33,
-      "median": 91520,
-      "p25": 70481,
-      "p75": 119291
+      "company": "cleo",
+      "n": 10,
+      "median": 90000,
+      "p25": 72500,
+      "p75": 120000
     },
     {
       "company": "gorgias",
-      "n": 12,
-      "median": 90206,
-      "p25": 81583,
-      "p75": 96616
+      "n": 15,
+      "median": 89594,
+      "p25": 79586,
+      "p75": 95736
     },
     {
-      "company": "cleo",
-      "n": 7,
-      "median": 90000,
-      "p25": 75000,
-      "p75": 90000
-    },
-    {
-      "company": "talkspace",
-      "n": 13,
-      "median": 81000,
-      "p25": 80000,
-      "p75": 163000
+      "company": "shipbobinc",
+      "n": 11,
+      "median": 87500,
+      "p25": 69000,
+      "p75": 150423
     },
     {
       "company": "d2l",
-      "n": 20,
-      "median": 79000,
-      "p25": 71745,
-      "p75": 130000
+      "n": 22,
+      "median": 82500,
+      "p25": 70000,
+      "p75": 110000
+    },
+    {
+      "company": "entrata",
+      "n": 17,
+      "median": 80850,
+      "p25": 46550,
+      "p75": 120000
+    },
+    {
+      "company": "swordhealth",
+      "n": 10,
+      "median": 77270,
+      "p25": 40467,
+      "p75": 171000
+    },
+    {
+      "company": "stockx",
+      "n": 9,
+      "median": 75000,
+      "p25": 65000,
+      "p75": 107500
     },
     {
       "company": "riskified",
-      "n": 14,
-      "median": 77264,
-      "p25": 68986,
-      "p75": 150000
-    },
-    {
-      "company": "gocardless",
-      "n": 26,
-      "median": 72297,
-      "p25": 47904,
-      "p75": 97353
-    },
-    {
-      "company": "trustarc",
-      "n": 3,
-      "median": 70130,
-      "p25": 63117,
-      "p75": 85909
+      "n": 12,
+      "median": 68357,
+      "p25": 68357,
+      "p75": 78201
     },
     {
       "company": "alan",
-      "n": 6,
-      "median": 61259,
-      "p25": 47418,
-      "p75": 72297
+      "n": 5,
+      "median": 67263,
+      "p25": 54139,
+      "p75": 71638
+    },
+    {
+      "company": "gocardless",
+      "n": 20,
+      "median": 65623,
+      "p25": 47467,
+      "p75": 87497
+    },
+    {
+      "company": "bloomreach",
+      "n": 15,
+      "median": 60045,
+      "p25": 48741,
+      "p75": 68735
     },
     {
       "company": "siteminder",
       "n": 3,
-      "median": 50239,
-      "p25": 50239,
-      "p75": 51561
+      "median": 49775,
+      "p25": 49775,
+      "p75": 51084
     },
     {
-      "company": "bloomreach",
-      "n": 18,
-      "median": 49209,
-      "p25": 46729,
-      "p75": 62468
+      "company": "qonto",
+      "n": 3,
+      "median": 45936,
+      "p25": 31718,
+      "p75": 52498
     },
     {
       "company": "deliveroo",
-      "n": 19,
-      "median": 44703,
-      "p25": 43709,
-      "p75": 45807
+      "n": 15,
+      "median": 44295,
+      "p25": 43311,
+      "p75": 44674
     },
     {
       "company": "backmarket",
-      "n": 12,
-      "median": 17219,
-      "p25": 17219,
-      "p75": 17219
+      "n": 8,
+      "median": 17062,
+      "p25": 17062,
+      "p75": 17062
     }
   ],
   "role_families": [
     {
       "family": "data / ml",
-      "n": 375,
-      "median": 237262
+      "n": 395,
+      "median": 236250
     },
     {
       "family": "product",
-      "n": 517,
-      "median": 225800
+      "n": 526,
+      "median": 225275
     },
     {
       "family": "engineering",
-      "n": 2158,
-      "median": 223712
-    },
-    {
-      "family": "design",
-      "n": 209,
-      "median": 209500
+      "n": 2195,
+      "median": 223925
     },
     {
       "family": "security",
-      "n": 347,
-      "median": 205000
+      "n": 316,
+      "median": 212600
+    },
+    {
+      "family": "design",
+      "n": 210,
+      "median": 210600
     },
     {
       "family": "finance / legal",
-      "n": 705,
-      "median": 195000
+      "n": 693,
+      "median": 191000
     },
     {
       "family": "marketing",
-      "n": 506,
-      "median": 187200
+      "n": 475,
+      "median": 190650
     },
     {
       "family": "other",
-      "n": 682,
-      "median": 186060
+      "n": 728,
+      "median": 177525
     },
     {
       "family": "sales",
-      "n": 1296,
-      "median": 169394
+      "n": 1348,
+      "median": 172500
     },
     {
       "family": "support / ops",
-      "n": 1251,
-      "median": 163000
+      "n": 1250,
+      "median": 163737
     }
   ]
 }
