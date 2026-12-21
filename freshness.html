@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How old are "open" job postings? 52 day median across 8,098 postings</title>
-<meta name="description" content="Age distribution of 8,098 live job postings read from company job boards: median 52 days old, 13.7% older than six months.">
+<title>How old are "open" job postings? 52 day median across 8,028 postings</title>
+<meta name="description" content="Age distribution of 8,028 live job postings read from company job boards: median 52 days old, 13.4% older than six months.">
 <link rel="canonical" href="https://sjdfi0wjvosdju9.github.io/freshness.html">
 <style>
   :root { color-scheme: light dark; }
@@ -27,63 +27,63 @@
 </style>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Radar Labs">
-<meta property="og:title" content="How old are &quot;open&quot; job postings? 52 day median across 8,098 postings">
-<meta property="og:description" content="Age distribution of 8,098 live job postings read from company job boards: median 52 days old, 13.7% older than six months.">
+<meta property="og:title" content="How old are &quot;open&quot; job postings? 52 day median across 8,028 postings">
+<meta property="og:description" content="Age distribution of 8,028 live job postings read from company job boards: median 52 days old, 13.4% older than six months.">
 <meta property="og:url" content="https://sjdfi0wjvosdju9.github.io/freshness.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="How old are &quot;open&quot; job postings? 52 day median across 8,098 postings">
-<meta name="twitter:description" content="Age distribution of 8,098 live job postings read from company job boards: median 52 days old, 13.7% older than six months.">
+<meta name="twitter:title" content="How old are &quot;open&quot; job postings? 52 day median across 8,028 postings">
+<meta name="twitter:description" content="Age distribution of 8,028 live job postings read from company job boards: median 52 days old, 13.4% older than six months.">
 </head>
 <body>
 <p class="meta"><a href="https://sjdfi0wjvosdju9.github.io/">Radar Labs</a> / <a href="https://sjdfi0wjvosdju9.github.io/salary-data.html">salary dataset</a> / freshness</p>
 <h1>How old are the postings that are still "open"?</h1>
-<p class="meta">8,098 live postings read on 2026-12-07 from 259 company boards, measured from each board's <em>first-published</em> field where it has one.</p>
+<p class="meta">8,028 live postings read on 2026-12-21 from 259 company boards, measured from each board's <em>first-published</em> field where it has one.</p>
 
 <div class="cards">
-  <div class="card"><span>Median age</span><div class="big">52d</div><span class="sub">p10 12d · p90 230d</span></div>
-  <div class="card"><span>Older than 30d</span><div class="big">69.5%</div><span class="sub">5,627 of 8,098</span></div><div class="card"><span>Older than 90d</span><div class="big">31.0%</div><span class="sub">2,508 of 8,098</span></div><div class="card"><span>Older than 180d</span><div class="big">13.7%</div><span class="sub">1,112 of 8,098</span></div><div class="card"><span>Older than 365d</span><div class="big">4.5%</div><span class="sub">365 of 8,098</span></div>
+  <div class="card"><span>Median age</span><div class="big">52d</div><span class="sub">p10 10d · p90 223d</span></div>
+  <div class="card"><span>Older than 30d</span><div class="big">70.0%</div><span class="sub">5,616 of 8,028</span></div><div class="card"><span>Older than 90d</span><div class="big">30.8%</div><span class="sub">2,470 of 8,028</span></div><div class="card"><span>Older than 180d</span><div class="big">13.4%</div><span class="sub">1,075 of 8,028</span></div><div class="card"><span>Older than 365d</span><div class="big">4.3%</div><span class="sub">346 of 8,028</span></div>
 </div>
 
 <h2>By board — and this is where it gets interesting</h2>
 <table>
 <thead><tr><th>Board</th><th class="n">Postings</th><th class="n">Median age (d)</th><th class="n">p90 (d)</th><th class="n">Oldest (d)</th><th class="n">&gt;180d</th><th>Date field</th></tr></thead>
 <tbody>
-<tr><td>greenhouse</td><td class="n">5,020</td><td class="n">53</td><td class="n">235</td><td class="n">2580</td><td class="n"><strong>13.5%</strong></td><td class="mono">first_published</td></tr>
-<tr><td>ashby</td><td class="n">2,930</td><td class="n">49</td><td class="n">217</td><td class="n">1292</td><td class="n"><strong>13.7%</strong></td><td class="mono">createdAt</td></tr>
-<tr><td>lever</td><td class="n">148</td><td class="n">50</td><td class="n">327</td><td class="n">1818</td><td class="n"><strong>20.9%</strong></td><td class="mono">publishedAt</td></tr>
+<tr><td>greenhouse</td><td class="n">4,980</td><td class="n">52</td><td class="n">224</td><td class="n">2594</td><td class="n"><strong>13.4%</strong></td><td class="mono">first_published</td></tr>
+<tr><td>ashby</td><td class="n">2,901</td><td class="n">52</td><td class="n">221</td><td class="n">1306</td><td class="n"><strong>13.0%</strong></td><td class="mono">createdAt</td></tr>
+<tr><td>lever</td><td class="n">147</td><td class="n">48</td><td class="n">321</td><td class="n">1306</td><td class="n"><strong>20.4%</strong></td><td class="mono">publishedAt</td></tr>
 </tbody>
 </table>
-<p class="meta">The date field column is the point. A scraper that reads <code>updated_at</code> on Greenhouse gets "last edited by a recruiter", not "posted": a requisition from 2024 shows up as a day old the moment someone fixes a typo. Our first pass did exactly that and reported 0% stale Greenhouse postings. Reading <code>first_published</code> instead changes the answer to 13.5%.</p>
+<p class="meta">The date field column is the point. A scraper that reads <code>updated_at</code> on Greenhouse gets "last edited by a recruiter", not "posted": a requisition from 2024 shows up as a day old the moment someone fixes a typo. Our first pass did exactly that and reported 0% stale Greenhouse postings. Reading <code>first_published</code> instead changes the answer to 13.4%.</p>
 
 <h2>Companies with the oldest open requisitions</h2>
 <table>
 <thead><tr><th>Company</th><th class="n">Postings</th><th class="n">Median age (d)</th><th class="n">Oldest (d)</th><th class="n">&gt;180d</th></tr></thead>
 <tbody>
-<tr><td>character</td><td class="n">13</td><td class="n">354</td><td class="n">1,048</td><td class="n"><strong>84.6%</strong></td></tr>
-<tr><td>zilliz</td><td class="n">6</td><td class="n">492</td><td class="n">1,292</td><td class="n"><strong>66.7%</strong></td></tr>
-<tr><td>delfina</td><td class="n">27</td><td class="n">297</td><td class="n">559</td><td class="n"><strong>63.0%</strong></td></tr>
-<tr><td>linear</td><td class="n">10</td><td class="n">187</td><td class="n">320</td><td class="n"><strong>60.0%</strong></td></tr>
-<tr><td>entrata</td><td class="n">22</td><td class="n">198</td><td class="n">1,818</td><td class="n"><strong>54.5%</strong></td></tr>
-<tr><td>wrike</td><td class="n">10</td><td class="n">183</td><td class="n">1,332</td><td class="n"><strong>50.0%</strong></td></tr>
-<tr><td>bloomreach</td><td class="n">15</td><td class="n">168</td><td class="n">2,072</td><td class="n"><strong>46.7%</strong></td></tr>
-<tr><td>doxel</td><td class="n">9</td><td class="n">174</td><td class="n">328</td><td class="n"><strong>44.4%</strong></td></tr>
-<tr><td>honehealth</td><td class="n">9</td><td class="n">118</td><td class="n">598</td><td class="n"><strong>44.4%</strong></td></tr>
-<tr><td>cognition</td><td class="n">9</td><td class="n">136</td><td class="n">410</td><td class="n"><strong>44.4%</strong></td></tr>
-<tr><td>databricks</td><td class="n">410</td><td class="n">115</td><td class="n">2,580</td><td class="n"><strong>37.6%</strong></td></tr>
-<tr><td>scaleai</td><td class="n">114</td><td class="n">128</td><td class="n">1,273</td><td class="n"><strong>36.8%</strong></td></tr>
-<tr><td>labelbox</td><td class="n">11</td><td class="n">76</td><td class="n">244</td><td class="n"><strong>36.4%</strong></td></tr>
-<tr><td>togetherai</td><td class="n">48</td><td class="n">114</td><td class="n">1,056</td><td class="n"><strong>35.4%</strong></td></tr>
-<tr><td>gocardless</td><td class="n">19</td><td class="n">74</td><td class="n">398</td><td class="n"><strong>31.6%</strong></td></tr>
-<tr><td>modal</td><td class="n">51</td><td class="n">77</td><td class="n">775</td><td class="n"><strong>31.4%</strong></td></tr>
-<tr><td>circleci</td><td class="n">13</td><td class="n">52</td><td class="n">410</td><td class="n"><strong>30.8%</strong></td></tr>
-<tr><td>figma</td><td class="n">76</td><td class="n">57</td><td class="n">678</td><td class="n"><strong>30.3%</strong></td></tr>
-<tr><td>latitude</td><td class="n">10</td><td class="n">54</td><td class="n">398</td><td class="n"><strong>30.0%</strong></td></tr>
-<tr><td>outreach</td><td class="n">7</td><td class="n">96</td><td class="n">804</td><td class="n"><strong>28.6%</strong></td></tr>
-<tr><td>dataiku</td><td class="n">7</td><td class="n">41</td><td class="n">209</td><td class="n"><strong>28.6%</strong></td></tr>
-<tr><td>d2l</td><td class="n">18</td><td class="n">67</td><td class="n">2,496</td><td class="n"><strong>27.8%</strong></td></tr>
-<tr><td>hex</td><td class="n">45</td><td class="n">48</td><td class="n">950</td><td class="n"><strong>26.7%</strong></td></tr>
-<tr><td>hyperbolic</td><td class="n">15</td><td class="n">95</td><td class="n">300</td><td class="n"><strong>26.7%</strong></td></tr>
-<tr><td>rain</td><td class="n">46</td><td class="n">96</td><td class="n">332</td><td class="n"><strong>26.1%</strong></td></tr>
+<tr><td>zilliz</td><td class="n">6</td><td class="n">506</td><td class="n">1,306</td><td class="n"><strong>100.0%</strong></td></tr>
+<tr><td>doxel</td><td class="n">7</td><td class="n">313</td><td class="n">342</td><td class="n"><strong>85.7%</strong></td></tr>
+<tr><td>linear</td><td class="n">9</td><td class="n">207</td><td class="n">334</td><td class="n"><strong>66.7%</strong></td></tr>
+<tr><td>delfina</td><td class="n">27</td><td class="n">311</td><td class="n">573</td><td class="n"><strong>63.0%</strong></td></tr>
+<tr><td>honehealth</td><td class="n">7</td><td class="n">230</td><td class="n">612</td><td class="n"><strong>57.1%</strong></td></tr>
+<tr><td>wrike</td><td class="n">8</td><td class="n">383</td><td class="n">1,068</td><td class="n"><strong>50.0%</strong></td></tr>
+<tr><td>gridmaticinc</td><td class="n">6</td><td class="n">163</td><td class="n">186</td><td class="n"><strong>50.0%</strong></td></tr>
+<tr><td>cognition</td><td class="n">7</td><td class="n">150</td><td class="n">347</td><td class="n"><strong>42.9%</strong></td></tr>
+<tr><td>databricks</td><td class="n">359</td><td class="n">112</td><td class="n">2,594</td><td class="n"><strong>37.0%</strong></td></tr>
+<tr><td>bloomreach</td><td class="n">19</td><td class="n">81</td><td class="n">2,086</td><td class="n"><strong>36.8%</strong></td></tr>
+<tr><td>scaleai</td><td class="n">106</td><td class="n">140</td><td class="n">1,287</td><td class="n"><strong>35.8%</strong></td></tr>
+<tr><td>entrata</td><td class="n">20</td><td class="n">75</td><td class="n">1,076</td><td class="n"><strong>35.0%</strong></td></tr>
+<tr><td>encord</td><td class="n">6</td><td class="n">12</td><td class="n">265</td><td class="n"><strong>33.3%</strong></td></tr>
+<tr><td>togetherai</td><td class="n">53</td><td class="n">97</td><td class="n">1,070</td><td class="n"><strong>32.1%</strong></td></tr>
+<tr><td>d2l</td><td class="n">19</td><td class="n">80</td><td class="n">2,510</td><td class="n"><strong>31.6%</strong></td></tr>
+<tr><td>descript</td><td class="n">7</td><td class="n">42</td><td class="n">364</td><td class="n"><strong>28.6%</strong></td></tr>
+<tr><td>figma</td><td class="n">93</td><td class="n">56</td><td class="n">692</td><td class="n"><strong>28.0%</strong></td></tr>
+<tr><td>labelbox</td><td class="n">11</td><td class="n">59</td><td class="n">258</td><td class="n"><strong>27.3%</strong></td></tr>
+<tr><td>rain</td><td class="n">46</td><td class="n">98</td><td class="n">346</td><td class="n"><strong>26.1%</strong></td></tr>
+<tr><td>attio</td><td class="n">12</td><td class="n">105</td><td class="n">223</td><td class="n"><strong>25.0%</strong></td></tr>
+<tr><td>elliptic</td><td class="n">8</td><td class="n">69</td><td class="n">223</td><td class="n"><strong>25.0%</strong></td></tr>
+<tr><td>persona</td><td class="n">8</td><td class="n">94</td><td class="n">335</td><td class="n"><strong>25.0%</strong></td></tr>
+<tr><td>hex</td><td class="n">41</td><td class="n">41</td><td class="n">964</td><td class="n"><strong>24.4%</strong></td></tr>
+<tr><td>lightningai</td><td class="n">43</td><td class="n">81</td><td class="n">1,195</td><td class="n"><strong>23.3%</strong></td></tr>
+<tr><td>hyperbolic</td><td class="n">13</td><td class="n">89</td><td class="n">270</td><td class="n"><strong>23.1%</strong></td></tr>
 </tbody>
 </table>
 <p class="meta">Only companies with at least five dated postings. A stale listing is not proof of a fake job — plenty of teams keep a rolling req open for a role they hire into continuously.</p>
@@ -93,7 +93,7 @@
 <p>Raw numbers: <a href="data/freshness.json">freshness.json</a>. The postings themselves, with dates and pay ranges: <a href="https://sjdfi0wjvosdju9.github.io/data/salary-ranges-full.csv">the dataset</a> (CC BY 4.0).</p>
 
 <footer>
-  <p>Read 2026-12-07 from the companies' own public job feeds. No scraping of aggregators, no cookies, no tracking. Data CC BY 4.0.</p>
+  <p>Read 2026-12-21 from the companies' own public job feeds. No scraping of aggregators, no cookies, no tracking. Data CC BY 4.0.</p>
 </footer>
 </body>
 </html>
