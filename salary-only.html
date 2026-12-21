@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Only jobs that publish a salary - ATS Job Feed</title>
-<meta name="description" content="Filter 266 companies' job boards down to the 8,098 postings that actually state a pay range, and pay only for rows you keep.">
+<meta name="description" content="Filter 266 companies' job boards down to the 8,028 postings that actually state a pay range, and pay only for rows you keep.">
 <link rel="canonical" href="https://sjdfi0wjvosdju9.github.io/salary-only.html">
 <link rel="icon" href="/favicon.ico">
 <style>
@@ -37,29 +37,29 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Radar Labs">
 <meta property="og:title" content="Only jobs that publish a salary - ATS Job Feed">
-<meta property="og:description" content="Filter 266 companies&#x27; job boards down to the 8,098 postings that actually state a pay range, and pay only for rows you keep.">
+<meta property="og:description" content="Filter 266 companies&#x27; job boards down to the 8,028 postings that actually state a pay range, and pay only for rows you keep.">
 <meta property="og:url" content="https://sjdfi0wjvosdju9.github.io/salary-only.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Only jobs that publish a salary - ATS Job Feed">
-<meta name="twitter:description" content="Filter 266 companies&#x27; job boards down to the 8,098 postings that actually state a pay range, and pay only for rows you keep.">
+<meta name="twitter:description" content="Filter 266 companies&#x27; job boards down to the 8,028 postings that actually state a pay range, and pay only for rows you keep.">
 </head>
 <body>
 <h1>Only the jobs that publish a salary</h1>
-<p class="meta">Measured 2026-12-07 · 266 companies · 18,369 postings scanned</p>
+<p class="meta">Measured 2026-12-21 · 266 companies · 17,967 postings scanned</p>
 
 <p>Most job feeds hand you everything and let you filter. That is fine until you are paying per row, and roughly <b>three in five</b> postings never state a number. Here is the same pool, split by whether the employer actually published pay:</p>
 
 <div class="cards">
-  <div class="card"><div class="big">8,098</div><span>postings with a pay range (44.1%)</span></div>
-  <div class="card"><div class="big">10,271</div><span>postings with no pay range</span></div>
-  <div class="card"><div class="big">$201,600</div><span>median annual pay (USD)</span></div>
+  <div class="card"><div class="big">8,028</div><span>postings with a pay range (44.7%)</span></div>
+  <div class="card"><div class="big">9,939</div><span>postings with no pay range</span></div>
+  <div class="card"><div class="big">$203,500</div><span>median annual pay (USD)</span></div>
 </div>
 
 <h2>Where pay gets published, by board</h2>
 <p>This is a property of the board, not of the employer's generosity: Greenhouse usually carries pay in the description, Ashby ships a structured field, Lever almost never does, Workable does not have a field at all.</p>
 <table>
 <tr><th>Board</th><th class=n>Postings</th><th class=n>With pay</th><th class=n>Rate</th></tr>
-<tr><td>greenhouse</td><td class=n>11,130</td><td class=n>5,020</td><td class=n>45.1%</td></tr><tr><td>ashby</td><td class=n>5,612</td><td class=n>2,930</td><td class=n>52.2%</td></tr><tr><td>lever</td><td class=n>1,559</td><td class=n>148</td><td class=n>9.5%</td></tr><tr><td>workable</td><td class=n>68</td><td class=n>0</td><td class=n>0.0%</td></tr>
+<tr><td>greenhouse</td><td class=n>10,920</td><td class=n>4,980</td><td class=n>45.6%</td></tr><tr><td>ashby</td><td class=n>5,602</td><td class=n>2,901</td><td class=n>51.8%</td></tr><tr><td>lever</td><td class=n>1,439</td><td class=n>147</td><td class=n>10.2%</td></tr><tr><td>workable</td><td class=n>6</td><td class=n>0</td><td class=n>0.0%</td></tr>
 </table>
 
 <h2>What a filtered run costs you</h2>
@@ -69,13 +69,13 @@
   <label for="n">Rows you want back: <output id="nval">100</output></label>
   <input id="n" type="range" min="10" max="1000" step="10" value="100">
   <div class="out">Estimated: <b id="cost">$0.1505</b> <span class="note" id="perrow"></span></div>
-  <p class="note">Without the filter you would be paying the same $0.0015 per row for a stream that is only ~44% usable, and you would spend your own compute or eyeballs separating the rest.</p>
+  <p class="note">Without the filter you would be paying the same $0.0015 per row for a stream that is only ~45% usable, and you would spend your own compute or eyeballs separating the rest.</p>
 </div>
 
 <h2>How to use it</h2>
 <p>One switch on the <a href="https://apify.com/contributory_garnet_hyz/ats-job-feed">ATS Job Feed</a> actor:</p>
 <pre><code>{"useVerifiedPool": true, "salaryOnly": true, "maxJobs": 100}</code></pre>
-<p>Add <code>"minSalaryUsd": 150000</code> to keep only postings that clear a floor, or <code>"includeDescriptions": false</code> for a cheaper run that still carries pay for Ashby and Lever (Greenhouse pay lives inside the description, so it disappears in that mode). If you do not want to pay at all, the same numbers are in the free <a href="/data/salary-ranges-full.csv">CSV</a> (8,098 rows, CC BY 4.0) and you can check a single employer on <a href="/lookup.html">the lookup page</a>.</p>
+<p>Add <code>"minSalaryUsd": 150000</code> to keep only postings that clear a floor, or <code>"includeDescriptions": false</code> for a cheaper run that still carries pay for Ashby and Lever (Greenhouse pay lives inside the description, so it disappears in that mode). If you do not want to pay at all, the same numbers are in the free <a href="/data/salary-ranges-full.csv">CSV</a> (8,028 rows, CC BY 4.0) and you can check a single employer on <a href="/lookup.html">the lookup page</a>.</p>
 
 <h2>Honest limits</h2>
 <ul>
